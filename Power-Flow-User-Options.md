@@ -1,7 +1,7 @@
 ### User Options
-<p align="center">
+
 ![](https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.png?raw=true)
-</p>
+
 
 The power flow user options should be defined using variable *flow*, in the following form:
   1. **flow.grid**: name of the mat-file that contains power system data
