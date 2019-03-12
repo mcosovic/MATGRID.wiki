@@ -21,9 +21,13 @@ In the following, we describe options for generating measurement sets.
   2. **device**: number of active (on status) measurement devices is defined over the subset of legacy devices [power flow], [current magnitude], [power injection], [voltage magnitude], over the PMUs
      * example: legset.device = [20 10 5 6]
      * example: pmuset.device = 10 
-  3. **optimal**: optimal PMUs placed to make the entire system observable only by PMUs
+  3. **optimal**: optimal PMUs placed to make the entire system observable only by PMUs [1]
      * pmuset.optimal = 1 - on
 
 <p align="center">
 <img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_estimation_chart.svg"  width=100%>
 </p>
+
+###
+References
+B. Gou, “Optimal placement of PMUs by integer linear programming,” IEEE Trans. Power Syst., vol. 23, no. 3, pp. 1525–1526, Aug. 2008.
