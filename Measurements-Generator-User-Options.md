@@ -28,6 +28,5 @@ In the following, we describe options for generating measurement sets.
 <img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_estimation_chart.svg"  width=100%>
 </p>
 
-###
-References
+### References
 B. Gou, “Optimal placement of PMUs by integer linear programming,” IEEE Trans. Power Syst., vol. 23, no. 3, pp. 1525–1526, Aug. 2008.
