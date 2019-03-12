@@ -1,0 +1,1 @@
+The module using AC power flow analysis to generate measurements and immediately proceeds with state estimation. The built-in measurements generator produces measurement data in the form described earlier in the state estimation module.
