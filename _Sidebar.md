@@ -1,5 +1,5 @@
 # My menu
-* [Home][home]
+* [PowerMarieEdu][home]
 * [Power Flow][PowerFlow]
   * [Input Data][PowerFlowInputs] 
   * [User Options][PowerFlowOptions]
