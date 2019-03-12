@@ -1,5 +1,3 @@
-## PowerMarieEdu
-
 The software package provides the solution of the AC and DC power flow, the non-linear and DC state estimation, as well as the state estimation with PMUs, with built-in measurements generator.
 
 Note that the state estimation only with PMUs is still in progress.
