@@ -5,8 +5,8 @@ The software package provides the solution of the AC and DC power flow, the non-
 ### Modules
 
 There are three main modules:
-1. **Power Flow** - using the executive m-file *power_flow.m* runs the AC and DC power flow,
+1. **Power Flow** - using the executive m-file *power_flow.m* runs the AC and DC power flow analysis,
 
 2. **State Estimation** - using the executive m-file *state_estimation.m* runs the non-linear, DC and PMU state estimation,
    
-3. **State Estimation with Built-in Measurements Generator** - using the executive m-file *power_estimation.m* runs the AC power flow, generates a set of measurements and continues with the state estimation.
+3. **State Estimation with Built-in Measurements Generator** - using the executive m-file *power_estimation.m* runs the AC power flow analysis, generates a set of measurements and immediately proceeds with the on of the state estimation routines.
