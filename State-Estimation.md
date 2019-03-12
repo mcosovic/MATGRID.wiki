@@ -1,0 +1,1 @@
+The module runs the non-linear and DC state estimation, as well as the state estimation with PMUs. The non-linear state estimation routine uses the Gauss-Newton method. Note that the state estimation only with PMUs is still in progress.
