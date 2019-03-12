@@ -1,3 +1,5 @@
 # My menu
 * [Home][home]
-* [Technical documentation][Power Flow]
+
+
+[home]: https://github.com/mcosovic/PowerMarieEdu/wiki
