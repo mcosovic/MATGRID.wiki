@@ -7,6 +7,7 @@
   * [Input Data][StateEstimationInputs]
   * [User Options][StateEstimationOptions]
 * [State Estimation with Measurements Generator][StateGenerator]
+  * [User Options][StateGeneratorOptions]
 
 
 [home]: https://github.com/mcosovic/PowerMarieEdu/wiki
@@ -19,3 +20,4 @@
 [StateEstimationOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-User-Options
 
 [StateGenerator]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-with-Built-in-Measurements-Generator
+[StateGeneratorOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/Measurements-Generator-User-Options
