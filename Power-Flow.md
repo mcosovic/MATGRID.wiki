@@ -1,0 +1,1 @@
+The module runs the AC and DC power flow analysis. The AC power flow routine uses the Newton-Raphson algorithm, where reactive power and voltage magnitudes constraints can be used, and only one constraint can be used for one simulation run.
