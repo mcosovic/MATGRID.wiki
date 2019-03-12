@@ -1,3 +1,3 @@
 The module runs the non-linear and DC state estimation, as well as the state estimation with PMUs. The non-linear state estimation routine uses the Gauss-Newton method. 
 
-Note that the state estimation only with PMUs is still in progress, and currently phasor measurements are integrated using polar coordinates resulting in the more accurate state estimates in comparison to the rectangular measurement representation, but it requires larger computing time and causes possible ill-conditioned.
+Note that the state estimation only with PMUs is still in progress, and currently phasor measurements are integrated using polar coordinates resulting in the more accurate state estimates in comparison to the rectangular measurement representation, but it requires larger computing time and causes possible ill-conditioned system.
