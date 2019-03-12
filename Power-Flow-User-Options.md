@@ -14,5 +14,5 @@ The power flow user options should be defined using variable *flow*, in the foll
       * flow.save = 1 - on     
 
 <p align="center">
-<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.png" width="90%" height="90%">
+<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.png" width="95%" height="95%">
 </p>
