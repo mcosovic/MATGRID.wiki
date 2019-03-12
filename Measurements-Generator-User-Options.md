@@ -3,6 +3,7 @@ The module combines the power flow and state estimation options, where additiona
 Built-in measurements generator receives inputs for measurement variances as struct variables *legvariance* (legacy measurements) and *pmuvariance* (phasor measurements), and inputs for measurement sets as struct variables *legset* (legacy measurements) and *pmuset* (phasor measurements). 
 
 First, we describe options for generating measurement variances.
+
   1. **unique**: applied the unique variance over all legacy or measurements from PMUs
       * example: legvariance.unique = 1e-06 
       * example: pmuvariance.unique = 1e-08   
