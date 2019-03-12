@@ -4,4 +4,4 @@
 
 
 [home]: https://github.com/mcosovic/PowerMarieEdu/wiki
-[PowerFlow]: https://github.com/mcosovic/PowerMarieEdu/wiki
+[PowerFlow]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow
