@@ -1,7 +1,7 @@
 # My menu
 * [Home][home]
 * [Power Flow][PowerFlow]
-  * [Inputs][PowerFlowInputs] 
+  * [Input Data][PowerFlowInputs] 
   * [User Options][PowerFlowOptions]
 * [State Estimation][StateEstimation]
 
