@@ -1,7 +1,7 @@
 # My menu
 * [Home][home]
 * [Power Flow][PowerFlow]
- * [Inputs][PowerFlowInputs] 
+  * [Inputs][PowerFlowInputs] 
 
 
 [home]: https://github.com/mcosovic/PowerMarieEdu/wiki
