@@ -1,6 +1,6 @@
 ### User Options
 <p align="center">
-<img src="![](/doc/figures/power_flow_chart.png)" scale="1">
+![](https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.png?raw=true)
 </p>
 
 The power flow user options should be defined using variable *flow*, in the following form:
