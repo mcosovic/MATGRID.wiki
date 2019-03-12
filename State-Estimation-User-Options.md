@@ -20,4 +20,9 @@ The state estimation user options should be defined using variable *estimate*, i
    6. **estimate.linear**: export the system model (matrix and vectors) for the linear state estimation problems in the variable *data.extras*
       * estimate.linear = 1 - on       
 
+<p align="center">
+<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/state_estimation_chart.png" width="95%" height="95%">
+</p>
+
+
 Note that currently phasor measurements are integrated using polar coordinates resulting in the more accurate state estimates in comparison to the rectangular measurement representation, but it requires larger computing time and causes possible ill-conditioned. 
