@@ -5,6 +5,7 @@
   * [User Options][PowerFlowOptions]
 * [State Estimation][StateEstimation]
   * [Input Data][StateEstimationInputs]
+  * [User Options][StateEstimationOptions]
 
 
 [home]: https://github.com/mcosovic/PowerMarieEdu/wiki
@@ -14,3 +15,4 @@
 
 [StateEstimation]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation
 [StateEstimationInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Input-Data
+[StateEstimationOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-User-Options
