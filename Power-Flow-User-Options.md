@@ -13,4 +13,4 @@ The power flow user options should be defined using variable *flow*, in the foll
    5. **flow.save**: write display data to a text file
       * flow.save = 1 - on     
 
-![](https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.png)
+![](https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.png){:height="50%" width="50%"}
