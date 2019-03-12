@@ -1,4 +1,4 @@
-The state estimation user options should be defined using variable *estimate*, in the following form:
+The state estimation user options should be defined using the struct variable *estimate*, in the following form:
   1. **grid**: name of the mat-file that contains power system and measurement data
       * example: estimate.grid = 'ieee300_411';
   2. **module**: non-linear, PMU or DC state estimation
