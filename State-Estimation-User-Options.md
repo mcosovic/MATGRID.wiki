@@ -21,7 +21,7 @@ The state estimation user options should be defined using variable *estimate*, i
       * estimate.linear = 1 - on       
 
 <p align="center">
-<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/state_estimation_chart.svg"  width=115%>
+<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/state_estimation_chart.svg"  width=100%>
 </p>
 
 Note that currently phasor measurements are integrated using polar coordinates resulting in the more accurate state estimates in comparison to the rectangular measurement representation, but it requires larger computing time and causes possible ill-conditioned. 
