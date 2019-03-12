@@ -1,8 +1,5 @@
 ### User Options
 
-![](https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.png?raw=true)
-
-
 The power flow user options should be defined using variable *flow*, in the following form:
   1. **flow.grid**: name of the mat-file that contains power system data
       * example: flow.grid = 'ieee300_411';
@@ -16,4 +13,7 @@ The power flow user options should be defined using variable *flow*, in the foll
       * flow.bus = 1 - on      
       * flow.branch = 1 - on        
    5. **flow.save**: write display data to a text file
-      * flow.save = 1 - on        
+      * flow.save = 1 - on     
+
+![](https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.png)
+   
