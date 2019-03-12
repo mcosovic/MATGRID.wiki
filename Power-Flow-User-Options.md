@@ -1,6 +1,6 @@
 The power flow user options should be defined using the struct variable *flow*, in the following form:
   1. **grid**: name of the mat-file that contains power system data
-      * example: flow.grid = 'ieee300_411';
+      * example: flow.grid = 'ieee300_411'
   2. **module**: AC or DC power flow
       * flow.module = 1 - AC power flow
       * flow.module = 2 - DC power flow
