@@ -10,7 +10,7 @@
   * [User Options][StateGeneratorOptions]
 
 
-[home]: https://github.com/mcosovic/PowerMarieEdu/wiki
+[home]: https://github.com/mcosovic/PowerMarieEdu/wiki/PowerMarieEdu
 [PowerFlow]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow
 [PowerFlowInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow-Input-Data
 [PowerFlowOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow-User-Options
