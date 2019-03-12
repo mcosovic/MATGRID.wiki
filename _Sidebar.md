@@ -2,8 +2,9 @@
 * [Home][home]
 * [Power Flow][PowerFlow]
   * [Inputs][PowerFlowInputs] 
-
+  * [Options][PowerFlowOptions]
 
 [home]: https://github.com/mcosovic/PowerMarieEdu/wiki
 [PowerFlow]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow
 [PowerFlowInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow-Input-Data
+[PowerFlowOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow-User-Options
