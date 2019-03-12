@@ -1,0 +1,1 @@
+PowerMarieEdu is licensed under the terms of the MIT License.
