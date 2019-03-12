@@ -21,7 +21,7 @@ The state estimation user options should be defined using variable *estimate*, i
       * estimate.linear = 1 - on       
 
 <p align="center">
-<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/state_estimation_chart.png" width="95%" height="95%">
+<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/state_estimation_chart.svg">
 </p>
 
 
