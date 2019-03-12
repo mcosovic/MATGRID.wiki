@@ -11,16 +11,16 @@ First, we describe options for generating measurement variances.
 	  * example: legvariance.random = [1e-05 1e-04]
 	  * example: pmuvariance.random = [1e-08 1e-06]
   3. **type**: variances applied over the subset of legacy measurements [active flow], [reactive flow], [current magnitude], [active injection], [reactive injection], [voltage magnitude], or over the subset of measurements from PMUs [current magnitude], [current angle], [voltage magnitude], [voltage angle]
+     * example: legvariance.type = [1e-06 1e-08 1e-08 1e-08 1e-06 1e-06]
+     * example: pmuvariance.type = [1e-12 1e-10 1e-12 1e-10]
 
 In the following, we describe options for generating measurement sets. 
-     * legvariance.type = [1e-06 1e-08 1e-08 1e-08 1e-06 1e-06]
-     * pmuvariance.type = [1e-12 1e-10 1e-12 1e-10]
   1. **redundancy**: randomized active (on status) legacy measurements or measurements from PMUs (magnitudes and angles) according to the redundancy
-     * legset.redundancy = 2.5 
-     * pmuset.redundancy = 1.5
+     * example: legset.redundancy = 2.5 
+     * example: pmuset.redundancy = 1.5
   2. **device**: number of active (on status) measurement devices is defined over the subset of legacy devices [power flow], [current magnitude], [power injection], [voltage magnitude], over the PMUs
-     * legset.device = [20 10 5 6]
-     * pmuset.device = 10 
+     * example: legset.device = [20 10 5 6]
+     * example: pmuset.device = 10 
   3. **pmuset.optimal**: optimal PMUs placed to make the entire system observable only by PMUs
      * pmuset.optimal = 1 - on
 
