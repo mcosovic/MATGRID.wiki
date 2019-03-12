@@ -17,3 +17,7 @@ The module combines the power flow and state estimation options, where additiona
      * pmuset.device = 10 
   6. **pmuset.optimal**: optimal PMUs placed to make the entire system observable only by PMUs
      * pmuset.optimal = 1 - on
+
+<p align="center">
+<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_estimation_chart.png" width="95%" height="95%">
+</p>
