@@ -60,12 +60,12 @@ DISPLAY
   |`'bus'`| bus data display 
   |`'branch'`| branch data display
   |`'estimate'`| estimation data display 
-  |`'esterrormate'`| evaluation data display
+  |`'error'`| evaluation data display
 
 </br>
 EXPORT
 
-  | Command | Description 
+  | Command <img width=250/> | Description 
   | --- | --- |
   |`'save'`| save display data 
   |`'export'`| export the system model without slack bus (for linear state estimation problems, exports in data.extras)
