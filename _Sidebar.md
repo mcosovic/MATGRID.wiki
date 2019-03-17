@@ -5,7 +5,7 @@
   * [Run Settings][PowerFlowOptions]
 * [State Estimation][StateEstimation]
   * [Input Data][StateEstimationInputs]
-  * [User Options][StateEstimationOptions]
+  * [Run Settings][StateEstimationOptions]
 * [Measurements Generator][StateGenerator]
   * [User Options][StateGeneratorOptions]
 
