@@ -4,7 +4,7 @@ The minimum amount of information with each instance of the data structure to ru
 
 First, the system base power is defined in (MVA) using *data.system.baseMVA*, and in the following, we describe the structure of other variables involved in *data.system*. 
 
-#### data.system.bus  
+#### data.system.bus
 
 | Column | Description | Unit
 | --- | --- | --- |
