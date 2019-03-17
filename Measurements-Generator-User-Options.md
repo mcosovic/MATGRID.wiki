@@ -1,29 +1,94 @@
-The module combines the power flow and state estimation options, where additional options are used for measurements generator. 
+The module combines the power flow and state estimation options, where additional options are used for measurements generator. Built-in measurements generator receives inputs for measurement variances, and inputs for measurement sets, to produce measurement data. The settings should be given as input arguments of the `leeloo` function in the m-file `power_estimation.m`.
 
-Built-in measurements generator receives inputs for measurement variances, and inputs for measurement sets, to produce measurement data.
+### Examples:
+```
+leeloo('data5_6', 'nonlinear', 'warm', 'bus');
+leeloo('data5_6', 'pmu', 'pmuOptimal', 'pmuUnique', 10^-12, 'save');
+leeloo('data5_6', 'dc', 'bus');
+leeloo('data5_6', 'dc', 'legDevice', [10 0 4 5], 'branch');
+leeloo('data5_6', 'dc', 'legUnique', 10^-4, 'branch');
+```
 
-First, we describe options for generating measurement variances.
+### Syntax:
+```
+leeloo(DATA, LIMITS, METHOD)
+leeloo(DATA, LIMITS, METHOD, START)
+leeloo(DATA, LIMITS, METHOD, START, SET)
+leeloo(DATA, LIMITS, METHOD, START, SET, VARIANCE)
+leeloo(DATA, LIMITS, METHOD, START, SET, VARIANCE, DISPLAY, EXPORT)
+```
+### Description:
+  - leeloo(DATA, LIMITS, METHOD) computes the AC power flow problem considering LIMITS (optional) and computes state estimation problem according to METHOD (sets and variances are defined by default settings)
+  - leeloo(DATA, LIMITS, METHOD, START) initialize the Gauss-Newton Method
+  - leeloo(DATA, LIMITS, METHOD, START, SET) defines measurment set, active and inactive measurments 
+  - leeloo(DATA, LIMITS, METHOD, START, SET, VARIANCE) defines measurment variances
+  - leeloo(DATA, LIMITS, METHOD, START, SET, VARIANCE, DISPLAY, EXPORT) allows to show results and export models
 
-  1. **unique**: applied the unique variance over all legacy or measurements from PMUs
-      * example: legvariance.unique = 1e-06 
-      * example: pmuvariance.unique = 1e-08   
-  2. **random**: randomized variances within limits [min max] applied over all legacy or measurements from PMUs
-	  * example: legvariance.random = [1e-05 1e-04]
-	  * example: pmuvariance.random = [1e-08 1e-06]
-  3. **type**: variances applied over the subset of legacy measurements [active flow], [reactive flow], [current magnitude], [active injection], [reactive injection], [voltage magnitude], or over the subset of measurements from PMUs [current magnitude], [current angle], [voltage magnitude], [voltage angle]
-     * example: legvariance.type = [1e-06 1e-08 1e-08 1e-08 1e-06 1e-06]
-     * example: pmuvariance.type = [1e-12 1e-10 1e-12 1e-10]
 
-In the following, we describe options for generating measurement sets. 
-  1. **redundancy**: randomized active (on status) legacy measurements or measurements from PMUs (magnitudes and angles) according to the redundancy
-     * example: legset.redundancy = 2.5 
-     * example: pmuset.redundancy = 1.5
-  2. **device**: number of active (on status) measurement devices is defined over the subset of legacy devices [power flow], [current magnitude], [power injection], [voltage magnitude], over the PMUs
-     * example: legset.device = [20 10 5 6]
-     * example: pmuset.device = 10 
-  3. **optimal**: optimal PMUs placement to make the entire system observable only by PMUs [1]
-     * pmuset.optimal = 1 - on
+#### Input Arguments:
 
+</br>
+DATA
+
+  | Example| Description 
+  | --- | --- |
+  |`'ieee30_41'`| first input argument in the `leeloo` function
+
+<br>
+</br>
+METHOD
+
+  | Command | Description 
+  | --- | --- |
+  |`'nonlinear'`| non-linear state estimation 
+  |`'pmu'`| linear state estimation only with PMUs
+  |`'dc'`| DC state estimation 
+
+<br>
+</br>
+START
+
+  | Command | Description | Default 
+  | --- | --- | ---
+  |`'warm'`| the initial point is defined as the one applied in AC power flow | 
+  |`'exact'`| the initial point is defined from the exact values, if those exist|
+  |`'flat',value`| `value = [x y]`, unique initial values for voltage angles (x) in  degree and magnitude (y) in per-unit |  [0;1]
+  |`'random',value`| `value = [x y z v]`, random perturbation between the minimum (x) and maximum (z) values of voltage angles in degrees, and minimum (z) and maximum (v) values of voltage magnitudes in per-units | [-0.5;0.5;0.95;1.05]
+
+<br>
+</br>
+SET
+
+  | Command <img width=450/> | Description | Default<img width=150/>
+  | --- | --- | ---
+  |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements [1] |  
+  |`'pmuRedundancy',value`| `value = x`, randomize phasor measurements according to redundancy x| maximum value of legacy redundancy
+  |`'pmuDevice',value`| `value = x`, enables phasor measurements according to number of measurement devices x placed on buses |  all PMUs are active
+  |`'legRedundancy',value`| randomize legacy measurements according to redundancy x | maximum value of phasor redundancy
+  |`'legDevice',value`| `value = [x y z v]`, enables legacy measurements according to device subsets [power flow], [current magnitude], [power injection], [voltage magnitude]| all legacy devices are active
+
+<br>
+</br>
+DISPLAY
+
+  | Command | Description 
+  | --- | --- |
+  |`'bus'`| bus data display 
+  |`'branch'`| branch data display
+  |`'estimate'`| estimation data display 
+  |`'error'`| evaluation data display
+
+<br>
+</br>
+EXPORT
+
+  | Command <img width=100/> | Description 
+  | --- | --- |
+  |`'save'`| save display data 
+  |`'export'`| export the system model without slack bus (for linear state estimation problems, exports in data.extras)
+  |`'exportSlack'`| export the system model with slack bus (for linear state estimation problems, exports in data.extras) 
+
+Note, except for the first input, the order of other inputs is arbitrary, as well as their appearance.
 <p align="center">
 <img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_estimation_chart.svg"  width=100%>
 </p>
