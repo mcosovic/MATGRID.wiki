@@ -20,7 +20,7 @@ The state estimation options should be given as input arguments of the *leeloo* 
  - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) allows to show results and export models
 
 #### Input Arguments:
- - DATA: the first input argument in the leeloo function must contain a name of the mat-file that contains power system and measurement data
+DATA: the first input argument in the leeloo function must contain a name of the mat-file that contains power system and measurement data
 
 </br>
 METHOD
