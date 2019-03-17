@@ -20,7 +20,13 @@ leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT);
  - leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT) allows to show results and export models
 
 ### Input Arguments:
-DATA: the first input argument in the leeloo function must contain a name of the mat-file that contains power system data
+
+</br>
+DATA
+
+  | Example| Description 
+  | --- | --- |
+  |`'ieee30_41'`| the first input argument in the `leeloo` function
 
 <br>
 </br>
