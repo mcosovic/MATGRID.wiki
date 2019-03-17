@@ -3,7 +3,7 @@ The module combines the power flow and state estimation options, where additiona
 ### Examples:
 ```
 leeloo('data5_6', 'nonlinear', 'warm', 'bus');
-leeloo('data5_6', 'pmu', 'pmuOptimal', 'pmuUnique', 10^-12, 'save');
+leeloo('data5_6', 'pmu', 'pmuOptimal', 'pmuUnique', 1e-12, 'save');
 leeloo('data5_6', 'dc', 'bus');
 leeloo('data5_6', 'dc', 'legDevice', [10 0 4 5], 'branch');
 leeloo('data5_6', 'dc', 'legUnique', 10^-4, 'branch');
@@ -61,8 +61,8 @@ START
   | --- | --- | ---
   |`'warm'`| the initial point is defined as the one applied in AC power flow | 
   |`'exact'`| the initial point is defined from the exact values, if those exist|
-  |`'flat',value`| `value = [x y]`, unique initial values for voltage angles (x) in  degree and magnitude (y) in per-unit |  x = 0, y = 1
-  |`'random',value`| `value = [x y z v]`, random perturbation between the minimum (x) and maximum (z) values of voltage angles in degrees, and minimum (z) and maximum (v) values of voltage magnitudes in per-units | x = -0.5, y = 0.5, z = 0.95, v = 1.05
+  |`'flat',value`| `value = [x y]`, unique initial values for voltage angles (x) in  degree and magnitude (y) in per-unit |  0, 1
+  |`'random',value`| `value = [x y z v]`, random perturbation between the minimum (x) and maximum (z) values of voltage angles in degrees, and minimum (z) and maximum (v) values of voltage magnitudes in per-units | -0.5, 0.5, 0.95, 1.05
 
 <br>
 </br>
