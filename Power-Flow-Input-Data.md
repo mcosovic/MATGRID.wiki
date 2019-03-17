@@ -4,7 +4,10 @@ The minimum amount of information with each instance of the data structure to ru
 
 First, the system base power is defined in (MVA) using `data.system.baseMVA`, and in the following, we describe the structure of other variables involved in `data.system`. 
 
-#### data.system.bus
+<br>
+</br>
+
+Bus data is located in `data.system.bus` with the structure as follows.
 
 | Column | Description | Unit
 | --- | --- | --- |
@@ -19,50 +22,62 @@ First, the system base power is defined in (MVA) using `data.system.baseMVA`, an
 | 9 | minimum voltage magnitude | per-unit |
 | 10 | maximum voltage magnitude |  per-unit |
 
-#### data.system.generator 
+<br>
+</br>
+
+Generator data is located in `data.system.generator` with the structure as follows.
 
 | Column | Description | Unit
 | --- | --- | --- |
 |1| bus number | - |
-|2| generator real power injection| MW |
-|3| generator reactive power injection| MVAr |
+|2| real power injection| MW |
+|3| reactive power injection| MVAr |
 |4| minimum reactive power injection| MVAr |
 |5| maximum reactive power injection| MVAr |
 |6| voltage magnitude| per-unit |
 |7| on/off status| - |
 
-#### data.system.line
+<br>
+</br>
+
+Transmission line data is located in `data.system.line` with the structure as follows.
 
 | Column | Description | Unit
 | --- | --- | --- |
 |1| from bus number| -
 |2| to bus number|-
-|3| transmission line resistance| per-unit 
-|4| transmission line reactance| per-unit
-|5| total transmission line charging susceptance| per-unit
+|3| resistance| per-unit 
+|4| reactance| per-unit
+|5| total charging susceptance| per-unit
 |6| on/off status| -
 
-#### data.system.inTransformer
+<br>
+</br>
+
+In-phase transformer data is located in `data.system.inTransformer` with the structure as follows.
 
 | Column | Description | Unit
 | --- | --- | --- |
 |1| from bus number| -
 |2| to bus number| - 
-|3| in-phase transformer resistance| per-unit 
-|4| in-phase transformer reactance| per-unit
-|5| total in-phase transformer charging susceptance| per-unit 
+|3| resistance| per-unit 
+|4| reactance| per-unit
+|5| total charging susceptance| per-unit 
 |6| turns ratio| - 
 |7| on/off status| -
 
-#### data.system.shiftTransformer 
+<br>
+</br>
+
+Phase-shifting transformer data is located in `data.system.shiftTransformer` with the structure as follows.
 
 | Column | Description | Unit
 | --- | --- | --- |
 |1| from bus number| -
 |2| to bus number|-
-|3| phase-shifting transformer resistance| per-unit  
-|4| phase-shifting transformer reactance| per-unit  
-|5| total phase-shifting charging susceptance| per-unit  
+|3| resistance| per-unit  
+|4| reactance| per-unit  
+|5| total charging susceptance| per-unit  
 |6| turns ratio| - 
 |7| shift angle| degree
 |8| on/off status| -  
