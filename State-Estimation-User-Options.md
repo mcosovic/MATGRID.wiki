@@ -65,7 +65,7 @@ DISPLAY
 </br>
 EXPORT
 
-  | Command <img width=250/> | Description 
+  | Command <img width=150/> | Description 
   | --- | --- |
   |`'save'`| save display data 
   |`'export'`| export the system model without slack bus (for linear state estimation problems, exports in data.extras)
