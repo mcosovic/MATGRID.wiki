@@ -7,7 +7,7 @@
   * [Input Data][StateEstimationInputs]
   * [Run Settings][StateEstimationOptions]
 * [Measurements Generator][StateGenerator]
-  * [User Options][StateGeneratorOptions]
+  * [Run Settings][StateGeneratorOptions]
 
 
 [home]: https://github.com/mcosovic/PowerMarieEdu/wiki/PowerMarieEdu
