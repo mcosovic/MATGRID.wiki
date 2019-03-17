@@ -17,7 +17,7 @@ leeloo(DATA, METHOD, START, SET)
 leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) 
 ```
 ### Description:
- - leeloo(DATA, METHOD) computes state estimation problem according to METHOD using power system and measurement DATA
+ - leeloo(DATA, METHOD) computes state estimation problem
  - leeloo(DATA, METHOD, START) initialize the Gauss-Newton Method
  - leeloo(DATA, METHOD, START, SET) defines measurement set, active and inactive measurements
  - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) allows to show results and export models
