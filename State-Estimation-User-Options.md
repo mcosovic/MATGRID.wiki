@@ -1,26 +1,29 @@
 The state estimation options should be given as input arguments of the *leeloo* function in the m-file *state_estimation.m*.
 
-#### Examples:
- - leeloo('data5_6', 'nonlinear', 'bus');
- - leeloo('data5_6', 'nonlinear', 'warm', 'bus', 'branch');
- - leeloo('data5_6', 'pmu', 'pmuOptimal', 'save');
- - leeloo('data5_6', 'dc', 'bus');
- - leeloo('data5_6', 'dc', 'legRedundancy', 4, 'branch');  
+### Examples:
+```
+leeloo('data5_6', 'nonlinear', 'bus');
+leeloo('data5_6', 'nonlinear', 'warm', 'bus', 'branch');
+leeloo('data5_6', 'pmu', 'pmuOptimal', 'save');
+leeloo('data5_6', 'dc', 'bus');
+leeloo('data5_6', 'dc', 'legRedundancy', 4, 'branch');  
+```
 
-#### Syntax:
- - leeloo(DATA, METHOD)
- - leeloo(DATA, METHOD, START)
- - leeloo(DATA, METHOD, START, SET)
- - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) 
-
-#### Description:
+### Syntax:
+```
+leeloo(DATA, METHOD)
+leeloo(DATA, METHOD, START)
+leeloo(DATA, METHOD, START, SET)
+leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) 
+```
+### Description:
  - leeloo(DATA, METHOD) computes state estimation problem according to METHOD using power system and measurement DATA
  - leeloo(DATA, METHOD, START) initialize the Gauss-Newton Method
  - leeloo(DATA, METHOD, START, SET) defines measurement set, active and inactive measurements
  - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) allows to show results and export models
 
 #### Input Arguments:
-DATA: the first input argument in the leeloo function must contain a name of the mat-file that contains power system and measurement data
+DATA: the first input argument in the `leeloo` function must contain a name of the mat-file that contains power system and measurement data
 
 </br>
 METHOD
