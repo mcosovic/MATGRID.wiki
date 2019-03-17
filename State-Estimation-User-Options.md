@@ -38,7 +38,7 @@ START
   | --- | --- | ---
   |`'warm'`| the initial point is defined as the one applied in AC power flow | - 
   |`'exact'`| the initial point is defined from the exact values, if those exist| -
-  |`'flat',Value`| unique initial values for voltage angles (X) in  degree and magnitude (Y) in per-unit |  [0 1]
+  |`'flat',Value`| Value = [X Y], unique initial values for voltage angles (X) in  degree and magnitude (Y) in per-unit |  [0 1]
   |`'random',Value`| random perturbation between the minimum (X) and maximum (Y) values of voltage angles in degrees, and minimum (Z) and maximum (V) values of voltage magnitudes in per-units | [-0.5,0.5,0.95,1.05]
 
 </br>
