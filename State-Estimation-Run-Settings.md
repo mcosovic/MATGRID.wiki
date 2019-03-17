@@ -89,7 +89,7 @@ Note, except for the first input, the order of other inputs is arbitrary, as wel
 
 
 <p align="center">
-<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/state_estimation_chart.svg"  width=100%>
+<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/state_estimation_chart.svg"  width=99%>
 </p>
 
 ### References
