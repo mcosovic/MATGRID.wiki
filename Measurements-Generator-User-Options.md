@@ -1,6 +1,6 @@
 The module combines the power flow and state estimation options, where additional options are used for measurements generator. 
 
-Built-in measurements generator receives inputs for measurement variances as struct variables *legvariance* (legacy measurements) and *pmuvariance* (phasor measurements), and inputs for measurement sets as struct variables *legset* (legacy measurements) and *pmuset* (phasor measurements). 
+Built-in measurements generator receives inputs for measurement variances, and inputs for measurement sets, to produce measurement data.
 
 First, we describe options for generating measurement variances.
 
