@@ -8,9 +8,11 @@ leeloo('data5_6', 'dc', 'main', 'branch' 'save');
 ```
 
 #### Syntax:
- - leeloo(DATA, METHOD)
- - leeloo(DATA, METHOD, LIMIT)
- - leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT) 
+```
+ leeloo(DATA, METHOD)
+ leeloo(DATA, METHOD, LIMIT)
+ leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT) 
+```
 
 #### Description:
  - leeloo(DATA, METHOD) computes power flow problem according
