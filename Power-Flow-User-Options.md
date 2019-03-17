@@ -1,25 +1,25 @@
 The power flow user options should be given as input arguments of the `leeloo` function in the m-file `power_flow.m`.
 
-####  Examples:
+###  Examples:
 ```
 leeloo('data5_6', 'ac', 'main');
 leeloo('data5_6', 'ac', 'reactive', 'main');
 leeloo('data5_6', 'dc', 'main', 'branch' 'save'); 
 ```
 
-#### Syntax:
+### Syntax:
 ```
 leeloo(DATA, METHOD);
 leeloo(DATA, METHOD, LIMIT);
 leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT); 
 ```
 
-#### Description:
+### Description:
  - leeloo(DATA, METHOD) computes power flow problem according
  - leeloo(DATA, METHOD, LIMIT) computes power flow problem considering reactive power and voltage magnitude constraints
  - leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT) allows to show results and export models
 
-#### Input Arguments:
+### Input Arguments:
 DATA: the first input argument in the leeloo function must contain a name of the mat-file that contains power system data
 
 <br>
