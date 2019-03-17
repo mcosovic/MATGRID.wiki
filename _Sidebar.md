@@ -12,8 +12,8 @@
 
 [home]: https://github.com/mcosovic/PowerMarieEdu/wiki/PowerMarieEdu
 [PowerFlow]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow
-[PowerFlowInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow-Run-Settings
-[PowerFlowOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow-User-Options
+[PowerFlowInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow-Input-Data
+[PowerFlowOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow-Run-Settings
 
 [StateEstimation]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation
 [StateEstimationInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Input-Data
