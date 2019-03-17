@@ -34,7 +34,7 @@ METHOD
 </br>
 START
 
-  | Command <img width=350/> | Description | Default <img width=280/>
+  | Command <img width=550/> | Description | Default <img width=280/>
   | --- | --- | ---
   |`'warm'`| the initial point is defined as the one applied in AC power flow | - 
   |`'exact'`| the initial point is defined from the exact values, if those exist| -
