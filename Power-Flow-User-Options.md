@@ -22,14 +22,16 @@ leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT);
 #### Input Arguments:
 DATA: the first input argument in the leeloo function must contain a name of the mat-file that contains power system data
 
+<br>
 </br>
 METHOD
 
   | Command | Description 
   | --- | --- |
   |`'ac'`| AC power flow analysis 
-  |`'dc'`| DC power flow analysis 
-
+  |`'dc'`| DC power flow analysis
+ 
+<br>
 </br>
  LIMITS
 
@@ -38,6 +40,7 @@ METHOD
   |`'reactive'`| forces reactive power constraints
   |`'voltage'`| forces voltage magnitude constraints 
 
+<br>
 </br>
  DISPLAY
 
@@ -46,6 +49,7 @@ METHOD
   |`'main'`| main bus data display
   |`'flow'`| power flow data display
 
+<br>
 </br>
  EXPORT
 
