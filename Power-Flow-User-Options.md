@@ -1,18 +1,36 @@
-The power flow user options should be defined using the struct variable *flow*, in the following form:
-  1. **grid**: name of the mat-file that contains power system data
-      * example: flow.grid = 'ieee300_411'
-  2. **module**: AC or DC power flow
-      * flow.module = 1 - AC power flow
-      * flow.module = 2 - DC power flow
-  3. **reactive** and **voltage**: forces reactive power and voltage magnitude constraints
-      * flow.reactive = 1 - on
-      * flow.voltage = 1 - on      
-  4. **bus** and **branch**: display
-      * flow.bus = 1 - on      
-      * flow.branch = 1 - on        
-   5. **save**: write display data to a text file
-      * flow.save = 1 - on     
+The power flow user options should be given as input arguments of the *leeloo* function in the m-file *power_flow*.
+
+####  Examples:
+ - leeloo('data5_6', 'ac', 'main');
+ - leeloo('data5_6', 'ac', 'reactive', 'main');
+ - leeloo('data5_6', 'dc', 'main', 'branch' 'save'); 
+
+#### Syntax:
+ - leeloo(DATA, METHOD)
+ - leeloo(DATA, METHOD, LIMIT)
+ - leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT) 
+
+#### Description:
+ - leeloo(DATA, METHOD) computes power flow problem according
+ - leeloo(DATA, METHOD, LIMIT) computes power flow problem considering reactive power and voltage magnitude constraints
+ - leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT) allows to show results and export models
+
+#### Input Arguments:
+ - DATA: the first input argument in the leeloo function must contain a name of the mat-file that contains power system data
+ - METHOD:
+     - 'ac': AC power flow analysis
+     - 'dc': DC power flow analysis
+ - LIMITS
+     - 'reactive': forces reactive power constraints
+     - 'voltage': forces voltage magnitude constraints
+ - DISPLAY
+     - 'main': main bus data display
+     - 'flow': power flow data display
+ - EXPORT
+     - 'save': save data display
+
+Note, except for the first input, the order of other inputs is arbitrary, as well as their appearance.
 
 <p align="center">
-<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.svg"  width=100%>
+<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.svg"  width=90%>
 </p>
