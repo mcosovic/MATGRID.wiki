@@ -25,7 +25,7 @@ leeloo(DATA, LIMITS, METHOD, START, SET, VARIANCE, DISPLAY, EXPORT)
   - leeloo(DATA, LIMITS, METHOD, START, SET, VARIANCE, DISPLAY, EXPORT) allows to show results and export models
 
 
-#### Input Arguments:
+### Input Arguments:
 
 </br>
 DATA
