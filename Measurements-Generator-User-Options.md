@@ -5,7 +5,7 @@ The module combines the power flow and state estimation options, where additiona
 leeloo('data5_6', 'nonlinear', 'warm', 'bus');
 leeloo('data5_6', 'pmu', 'pmuOptimal', 'pmuUnique', 1e-12, 'save');
 leeloo('data5_6', 'dc', 'bus');
-leeloo('data5_6', 'dc', 'legDevice', [10 0 4 5], 'branch');
+leeloo('data5_6', 'dc', 'legDevice', [10 0 4 0], 'branch');
 leeloo('data5_6', 'dc', 'legUnique', 10^-4, 'branch');
 ```
 
