@@ -1,4 +1,4 @@
-The state estimation options should be given as input arguments of the *leeloo* function in the m-file *state_estimation.m*.
+The state estimation options should be given as input arguments of the `leeloo` function in the m-file `state_estimation.m`.
 
 ### Examples:
 ```
@@ -23,8 +23,15 @@ leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT)
  - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) allows to show results and export models
 
 #### Input Arguments:
-DATA: the first input argument in the `leeloo` function must contain a name of the mat-file that contains power system and measurement data
 
+</br>
+DATA
+
+  | Example| Description 
+  | --- | --- |
+  |`'ieee30_41'`| first input argument in the `leeloo` function
+
+<br>
 </br>
 METHOD
 
@@ -34,6 +41,7 @@ METHOD
   |`'pmu'`| linear state estimation only with PMUs
   |`'dc'`| DC state estimation 
 
+<br>
 </br>
 START
 
@@ -41,20 +49,22 @@ START
   | --- | --- | ---
   |`'warm'`| the initial point is defined as the one applied in AC power flow | - 
   |`'exact'`| the initial point is defined from the exact values, if those exist| -
-  |`'flat',Value`| Value = [X Y], unique initial values for voltage angles (X) in  degree and magnitude (Y) in per-unit |  [0 1]
-  |`'random',Value`| Value = [X Y Z V], random perturbation between the minimum (X) and maximum (Y) values of voltage angles in degrees, and minimum (Z) and maximum (V) values of voltage magnitudes in per-units | [-0.5,0.5,0.95,1.05]
+  |`'flat',value`| `value = [x y]`, unique initial values for voltage angles (x) in  degree and magnitude (y) in per-unit |  [0;1]
+  |`'random',value`| `value = [x y z v]`, random perturbation between the minimum (X) and maximum (Y) values of voltage angles in degrees, and minimum (Z) and maximum (V) values of voltage magnitudes in per-units | [-0.5;0.5;0.95;1.05]
 
+<br>
 </br>
 SET
 
   | Command <img width=450/> | Description | Default<img width=150/>
   | --- | --- | ---
   |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements | - 
-  |`'pmuRedundancy', X`| randomize phasor measurements according to redundancy X| maximum value of legacy redundancy
-  |`'pmuDevice', X`| enables phasor measurements according to number of measurement devices X placed on buses |  all PMUs are active
-  |`'legRedundancy', X`| randomize legacy measurements according to redundancy X | maximum value of phasor redundancy
-  |`'legDevice', [X Y Z V]`| enables legacy measurements according to device subsets [power flow], [current magnitude], [power injection], [voltage magnitude]| all legacy devices are active
+  |`'pmuRedundancy',value`| `value = x`, randomize phasor measurements according to redundancy x| maximum value of legacy redundancy
+  |`'pmuDevice',value`| `value = x`, enables phasor measurements according to number of measurement devices x placed on buses |  all PMUs are active
+  |`'legRedundancy',value`| randomize legacy measurements according to redundancy X | maximum value of phasor redundancy
+  |`'legDevice',Value`| `value = [x y z v]`, enables legacy measurements according to device subsets [power flow], [current magnitude], [power injection], [voltage magnitude]| all legacy devices are active
 
+<br>
 </br>
 DISPLAY
 
@@ -65,6 +75,7 @@ DISPLAY
   |`'estimate'`| estimation data display 
   |`'error'`| evaluation data display
 
+<br>
 </br>
 EXPORT
 
@@ -72,7 +83,7 @@ EXPORT
   | --- | --- |
   |`'save'`| save display data 
   |`'export'`| export the system model without slack bus (for linear state estimation problems, exports in data.extras)
-  |`'export slack'`| export the system model with slack bus (for linear state estimation problems, exports in data.extras) 
+  |`'exportSlack'`| export the system model with slack bus (for linear state estimation problems, exports in data.extras) 
 
 Note, except for the first input, the order of other inputs is arbitrary, as well as their appearance.
 
