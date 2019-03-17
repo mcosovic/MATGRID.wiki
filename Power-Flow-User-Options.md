@@ -18,13 +18,15 @@ The power flow user options should be given as input arguments of the *leeloo* f
 #### Input Arguments:
 DATA: the first input argument in the leeloo function must contain a name of the mat-file that contains power system data
 
-METHOD:
+</br>
+METHOD
 
   | Command | Description 
   | --- | --- |
   |`'ac'`| AC power flow analysis 
   |`'dc'`| DC power flow analysis 
 
+</br>
  LIMITS
 
   | Command | Description 
@@ -32,6 +34,7 @@ METHOD:
   |`'reactive'`| forces reactive power constraints
   |`'voltage'`| forces voltage magnitude constraints 
 
+</br>
  DISPLAY
 
   | Command | Description 
@@ -39,6 +42,7 @@ METHOD:
   |`'main'`| main bus data display
   |`'flow'`| power flow data display
 
+</br>
  EXPORT
 
   | Command | Description 
