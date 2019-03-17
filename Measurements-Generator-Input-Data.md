@@ -1,0 +1,1 @@
+The module uses the input data in the form described earlier in the [power flow module](https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow-Input-Data).
