@@ -61,8 +61,8 @@ SET
   |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements | - 
   |`'pmuRedundancy',value`| `value = x`, randomize phasor measurements according to redundancy x| maximum value of legacy redundancy
   |`'pmuDevice',value`| `value = x`, enables phasor measurements according to number of measurement devices x placed on buses |  all PMUs are active
-  |`'legRedundancy',value`| randomize legacy measurements according to redundancy X | maximum value of phasor redundancy
-  |`'legDevice',Value`| `value = [x y z v]`, enables legacy measurements according to device subsets [power flow], [current magnitude], [power injection], [voltage magnitude]| all legacy devices are active
+  |`'legRedundancy',value`| randomize legacy measurements according to redundancy x | maximum value of phasor redundancy
+  |`'legDevice',value`| `value = [x y z v]`, enables legacy measurements according to device subsets [power flow], [current magnitude], [power injection], [voltage magnitude]| all legacy devices are active
 
 <br>
 </br>
