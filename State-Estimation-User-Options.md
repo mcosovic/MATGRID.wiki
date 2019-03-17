@@ -44,7 +44,7 @@ START
 </br>
 SET
 
-  | Command <img width=500/> | Description | Default<img width=150/>
+  | Command <img width=450/> | Description | Default<img width=150/>
   | --- | --- | ---
   |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements | - 
   |`'pmuRedundancy', X`| randomize phasor measurements according to redundancy X| maximum value of legacy redundancy
