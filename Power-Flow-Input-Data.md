@@ -17,8 +17,8 @@ Bus data is located in `data.system.bus` with the structure as follows.
 | 4  | initial voltage magnitude | per-unit |
 | 5 | load real power injection | MW |
 | 6 | load reactive power injection | MVAr |
-| 7 | conductance of the shunt element (equivalent power) | MW |
-| 8 | susceptance of the shunt element (equivalent power)  | MVAr |
+| 7 | shunt element (equivalent active power) | MW |
+| 8 | shunt element (equivalent reactive power)  | MVAr |
 | 9 | minimum voltage magnitude | per-unit |
 | 10 | maximum voltage magnitude |  per-unit |
 
