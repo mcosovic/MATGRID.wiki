@@ -6,7 +6,7 @@
 * [State Estimation][StateEstimation]
   * [Input Data][StateEstimationInputs]
   * [Run Settings][StateEstimationOptions]
-* [Measurements Generator][StateGenerator]
+* [SE with Measurements Generator][StateGenerator]
   * [Input Data][StateGeneratorInputs]
   * [Run Settings][StateGeneratorOptions]
 
