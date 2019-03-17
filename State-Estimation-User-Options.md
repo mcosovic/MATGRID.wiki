@@ -58,7 +58,7 @@ SET
 
   | Command <img width=450/> | Description | Default<img width=150/>
   | --- | --- | ---
-  |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements |  
+  |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements [1] |  
   |`'pmuRedundancy',value`| `value = x`, randomize phasor measurements according to redundancy x| maximum value of legacy redundancy
   |`'pmuDevice',value`| `value = x`, enables phasor measurements according to number of measurement devices x placed on buses |  all PMUs are active
   |`'legRedundancy',value`| randomize legacy measurements according to redundancy x | maximum value of phasor redundancy
@@ -91,3 +91,6 @@ Note, except for the first input, the order of other inputs is arbitrary, as wel
 <p align="center">
 <img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/state_estimation_chart.svg"  width=100%>
 </p>
+
+### References
+B. Gou, “Optimal placement of PMUs by integer linear programming,” IEEE Trans. Power Syst., vol. 23, no. 3, pp. 1525–1526, Aug. 2008.
