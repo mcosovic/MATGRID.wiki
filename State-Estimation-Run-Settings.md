@@ -22,7 +22,7 @@ leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT)
  - leeloo(DATA, METHOD, START, SET) defines measurement set, active and inactive measurements
  - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) allows to show results and export models
 
-#### Input Arguments:
+### Input Arguments:
 
 </br>
 DATA
