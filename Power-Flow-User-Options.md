@@ -1,4 +1,4 @@
-The power flow user options should be given as input arguments of the *leeloo* function in the m-file *power_flow*.
+The power flow user options should be given as input arguments of the *leeloo* function in the m-file *power_flow.m*.
 
 ####  Examples:
  - leeloo('data5_6', 'ac', 'main');
