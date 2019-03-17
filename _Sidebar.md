@@ -22,4 +22,4 @@
 
 [StateGenerator]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-with-Built-in-Measurements-Generator
 [StateGeneratorInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/Measurements-Generator-Input-Data
-[StateGeneratorOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/Measurements-Generator-Run-Settings
+[StateGeneratorOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-with-Measurements-Generator-Run-Settings
