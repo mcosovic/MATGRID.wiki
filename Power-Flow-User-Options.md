@@ -1,9 +1,11 @@
 The power flow user options should be given as input arguments of the *leeloo* function in the m-file *power_flow.m*.
 
 ####  Examples:
- - leeloo('data5_6', 'ac', 'main');
- - leeloo('data5_6', 'ac', 'reactive', 'main');
- - leeloo('data5_6', 'dc', 'main', 'branch' 'save'); 
+```
+leeloo('data5_6', 'ac', 'main');
+leeloo('data5_6', 'ac', 'reactive', 'main');
+leeloo('data5_6', 'dc', 'main', 'branch' 'save'); 
+```
 
 #### Syntax:
  - leeloo(DATA, METHOD)
