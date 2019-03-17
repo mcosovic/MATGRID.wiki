@@ -2,7 +2,7 @@
 * [PowerMarieEdu][home]
 * [Power Flow][PowerFlow]
   * [Input Data][PowerFlowInputs] 
-  * [User Options][PowerFlowOptions]
+  * [Run Settings][PowerFlowOptions]
 * [State Estimation][StateEstimation]
   * [Input Data][StateEstimationInputs]
   * [User Options][StateEstimationOptions]
