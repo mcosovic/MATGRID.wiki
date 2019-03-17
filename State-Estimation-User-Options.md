@@ -47,8 +47,8 @@ START
 
   | Command | Description | Default 
   | --- | --- | ---
-  |`'warm'`| the initial point is defined as the one applied in AC power flow | - 
-  |`'exact'`| the initial point is defined from the exact values, if those exist| -
+  |`'warm'`| the initial point is defined as the one applied in AC power flow | 
+  |`'exact'`| the initial point is defined from the exact values, if those exist|
   |`'flat',value`| `value = [x y]`, unique initial values for voltage angles (x) in  degree and magnitude (y) in per-unit |  [0;1]
   |`'random',value`| `value = [x y z v]`, random perturbation between the minimum (x) and maximum (z) values of voltage angles in degrees, and minimum (z) and maximum (v) values of voltage magnitudes in per-units | [-0.5;0.5;0.95;1.05]
 
@@ -58,7 +58,7 @@ SET
 
   | Command <img width=450/> | Description | Default<img width=150/>
   | --- | --- | ---
-  |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements | - 
+  |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements |  
   |`'pmuRedundancy',value`| `value = x`, randomize phasor measurements according to redundancy x| maximum value of legacy redundancy
   |`'pmuDevice',value`| `value = x`, enables phasor measurements according to number of measurement devices x placed on buses |  all PMUs are active
   |`'legRedundancy',value`| randomize legacy measurements according to redundancy x | maximum value of phasor redundancy
