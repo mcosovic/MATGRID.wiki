@@ -36,6 +36,15 @@ DATA
 
 <br>
 </br>
+ LIMITS
+
+  | Command | Description 
+  | --- | --- |
+  |`'reactive'`| forces reactive power constraints
+  |`'voltage'`| forces voltage magnitude constraints 
+
+<br>
+</br>
 METHOD
 
   | Command | Description 
@@ -69,12 +78,27 @@ SET
 
 <br>
 </br>
+VARIANCE
+
+  | Command | Description | Default 
+  | --- | --- | ---
+  |`'pmuUnique',value`| applied unique variance x over all phasor measurements | 1e-12
+  |`'pmuRandom',value`| `value = [x y]`, randomized variances within limits x and y applied over all phasor measurements | x = 1e-12, y = 1e-10
+  |`'pmuType',value`| `value = [x y z v]`, defining variances over the subset of measurements from PMUs [current magnitude], [current angle], [voltage magnitude], [voltage angle] | x = 1e-10, y = 1e-12, z = 1e-10, v = 1e-12  
+  |`'legUnique',value`| applied unique variance x over all legacy measurements | 1e-8
+ |`'legRandom',value`| `value = [x y]`, randomized variances within limits x and y applied over all legacy measurements | x = 1e-9, y = 1e-8
+  |`'legType',value`| `value = [x y z v p q]`, defining variances over the subset of legacy measurements [active flow], [reactive flow], [current magnitude], [active injection], [reactive injection], [voltage magnitude] | x = 1e-6, y = 1e-8, z = 1e-8, v = 1e-6, p = 1e-8, q = 1e-8  
+
+<br>
+</br>
 DISPLAY
 
   | Command | Description 
   | --- | --- |
-  |`'bus'`| bus data display 
-  |`'branch'`| branch data display
+  |`'main'`| main power flow bus data display
+  |`'flow'`| power flow data display
+  |`'bus'`| bus data display after state estimation 
+  |`'branch'`| power flow data display after state estimation 
   |`'estimate'`| estimation data display 
   |`'error'`| evaluation data display
 
