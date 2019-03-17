@@ -16,22 +16,34 @@ The power flow user options should be given as input arguments of the *leeloo* f
  - leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT) allows to show results and export models
 
 #### Input Arguments:
- - DATA: the first input argument in the leeloo function must contain a name of the mat-file that contains power system data
- - METHOD:
+DATA: the first input argument in the leeloo function must contain a name of the mat-file that contains power system data
 
-| Option| Description | Unit
-| --- | --- | --- |
-|'ac'| AC power flow analysis |
-|'dc'| DC power flow analysis |
+METHOD:
 
- - LIMITS
-     - 'reactive': forces reactive power constraints
-     - 'voltage': forces voltage magnitude constraints
- - DISPLAY
-     - 'main': main bus data display
-     - 'flow': power flow data display
- - EXPORT
-     - 'save': save data display
+  | Command | Description 
+  | --- | --- |
+  |`'ac'`| AC power flow analysis 
+  |`'dc'`| DC power flow analysis 
+
+ LIMITS
+
+  | Command | Description 
+  | --- | --- |
+  |`'reactive'`| forces reactive power constraints
+  |`'voltage'`| forces voltage magnitude constraints 
+
+ DISPLAY
+
+  | Command | Description 
+  | --- | --- |
+  |`'main'`| main bus data display
+  |`'flow'`| power flow data display
+
+ EXPORT
+
+  | Command | Description 
+  | --- | --- |
+  |`'save'`| save data display
 
 Note, except for the first input, the order of other inputs is arbitrary, as well as their appearance.
 
