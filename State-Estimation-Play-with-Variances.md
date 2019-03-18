@@ -1,4 +1,4 @@
-Play with variances represents an additional option of the state estimation module. It allows changing of measurement values according to defined settings for variances. To successfully execute the routine, exact values of electrical quantities must be known and given in the input struct variable. 
+Play with variances represents an additional option of the state estimation module. It allows changing of measurement values according to defined settings for variances. To successfully execute the routine, exact values of electrical quantities must be known and given in the input [variables](https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Input-Data). 
 
 ### Examples:
 ```
