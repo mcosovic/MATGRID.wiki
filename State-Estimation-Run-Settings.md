@@ -1,4 +1,4 @@
-The state estimation options should be given as input arguments of the `leeloo` function in the m-file `state_estimation.m`.
+The state estimation settings should be given as input arguments of the `leeloo` function in the m-file `state_estimation.m`. Here, we are given the main settings to run the module, and we draw your attention to the additional options, where measurement values and sets can be changed.
 
 ### Examples:
 ```
