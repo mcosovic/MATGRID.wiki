@@ -1,4 +1,4 @@
-As an option, it is possible to change measurement variances, which will produce new measurement values.
+Play with variances represents an additional option of the state estimation module. It allows changing of measurement values according to defined settings for variances. To successfully execute the routine, exact values of electrical quantities must be known and given in the input struct variable. 
 
 ### Examples:
 ```
