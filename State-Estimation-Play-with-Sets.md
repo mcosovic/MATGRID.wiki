@@ -3,6 +3,7 @@ As an option, it is possible to change measurement sets.
 ### Examples:
 ```
 leeloo('data5_6', 'nonlinear', 'legRedundancy', 4);
+```
 
 ### Syntax:
 ```
