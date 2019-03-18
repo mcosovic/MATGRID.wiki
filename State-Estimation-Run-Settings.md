@@ -4,23 +4,19 @@ The state estimation options should be given as input arguments of the `leeloo` 
 ```
 leeloo('data5_6', 'nonlinear', 'bus');
 leeloo('data5_6', 'nonlinear', 'warm', 'bus', 'branch');
-leeloo('data5_6', 'pmu', 'pmuOptimal', 'save');
-leeloo('data5_6', 'dc', 'bus');
-leeloo('data5_6', 'dc', 'legRedundancy', 4, 'branch');  
+leeloo('data5_6', 'dc', 'bus', 'save');
 ```
 
 ### Syntax:
 ```
 leeloo(DATA, METHOD)
 leeloo(DATA, METHOD, START)
-leeloo(DATA, METHOD, START, SET)
-leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) 
+leeloo(DATA, METHOD, START, DISPLAY, EXPORT) 
 ```
 ### Description:
  - leeloo(DATA, METHOD) computes the state estimation problem
  - leeloo(DATA, METHOD, START) initialize the Gauss-Newton Method
- - leeloo(DATA, METHOD, START, SET) defines measurement set, active and inactive measurements
- - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) allows to show results and export models
+ - leeloo(DATA, METHOD, START, DISPLAY, EXPORT) allows to show results and export models
 
 ### Input Arguments:
 
@@ -51,18 +47,6 @@ START
   |`'exact'`| the initial point is defined from the exact values, if those exist
   |`'flat',value`| `value = [x y]`, unique initial values for voltage angles (x) in degree and magnitude (y) in per-unit, default setting: `value = [0 1]` 
   |`'random',value`| `value = [x y z v]`, random perturbation between the minimum (x) and maximum (z) values of voltage angles in degrees, and minimum (z) and maximum (v) values of voltage magnitudes in per-units, default setting: `value = [-0.5 0.5 0.95 1.05]` 
-
-<br>
-</br>
-SET
-
-  | Command | Description 
-  | --- | --- 
-  |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements [1]   
-  |`'pmuRedundancy',value`| `value = x`, randomize phasor measurements according to redundancy (x), default setting: `maximum value of legacy redundancy`
-  |`'pmuDevice',value`| `value = x`, enables phasor measurements according to number of measurement devices (x) placed on buses, default setting: `all PMUs are active`
-  |`'legRedundancy',value`| `value = x`, randomize legacy measurements according to redundancy (x), default setting: `maximum value of phasor redundancy`
-  |`'legDevice',value`| `value = [x y z v]`, enables legacy measurements according to device subsets [power flow], [current magnitude], [power injection], [voltage magnitude], default setting: `all legacy devices are active`
 
 <br>
 </br>
