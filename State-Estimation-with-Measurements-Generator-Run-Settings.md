@@ -71,9 +71,9 @@ SET
   | Command | Description 
   | --- | --- 
   |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements [1]   
-  |`'pmuRedundancy',value`| `value = x`, randomize phasor measurements according to redundancy x, default setting: `maximum value of legacy redundancy`
-  |`'pmuDevice',value`| `value = x`, enables phasor measurements according to number of measurement devices x placed on buses, default setting: `all PMUs are active`
-  |`'legRedundancy',value`| randomize legacy measurements according to redundancy x, default setting: `maximum value of phasor redundancy`
+  |`'pmuRedundancy',value`| `value = x`, randomize phasor measurements according to redundancy (x), default setting: `maximum value of legacy redundancy`
+  |`'pmuDevice',value`| `value = x`, enables phasor measurements according to number of measurement devices (x) placed on buses, default setting: `all PMUs are active`
+  |`'legRedundancy',value`| `value = x`, randomize legacy measurements according to redundancy (x), default setting: `maximum value of phasor redundancy`
   |`'legDevice',value`| `value = [x y z v]`, enables legacy measurements according to device subsets [power flow], [current magnitude], [power injection], [voltage magnitude], default setting: `all legacy devices are active`
 
 <br>
@@ -82,11 +82,11 @@ VARIANCE
 
   | Command | Description 
   | --- | --- 
-  |`'pmuUnique',value`| applied unique variance x over all phasor measurements, default setting: `value = 1e-12`
-  |`'pmuRandom',value`| `value = [x y]`, randomized variances within limits x and y applied over all phasor measurements, default setting: `value = [1e-12 1e-10]`
+  |`'pmuUnique',value`| `value = x`, applied unique variance (x) over all phasor measurements, default setting: `value = 1e-12`
+  |`'pmuRandom',value`| `value = [x y]`, randomized variances within limits (x) and (y) applied over all phasor measurements, default setting: `value = [1e-12 1e-10]`
   |`'pmuType',value`| `value = [x y z v]`, defining variances over the subset of measurements from PMUs [current magnitude], [current angle], [voltage magnitude], [voltage angle], default setting: `value = [1e-10 1e-12 1e-10 1e-12]`  
-  |`'legUnique',value`| applied unique variance x over all legacy measurements, default setting: `value = 1e-8`
- |`'legRandom',value`| `value = [x y]`, randomized variances within limits x and y applied over all legacy measurements, default setting: `value = [1e-9 1e-8]`
+  |`'legUnique',value`| `value = x`, applied unique variance (x) over all legacy measurements, default setting: `value = 1e-8`
+ |`'legRandom',value`| `value = [x y]`, randomized variances within limits (x) and (y) applied over all legacy measurements, default setting: `value = [1e-9 1e-8]`
   |`'legType',value`| `value = [x y z v p q]`, defining variances over the subset of legacy measurements [active flow], [reactive flow], [current magnitude], [active injection], [reactive injection], [voltage magnitude], default setting `value = [1e-6 1e-8 1e-8 1e-6 1e-8 1e-8]`  
 
 <br>
