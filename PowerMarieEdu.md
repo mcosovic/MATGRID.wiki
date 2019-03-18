@@ -1,6 +1,6 @@
-The software package provides the solution of the AC and DC power flow, the non-linear and DC state estimation, as well as the linear state estimation only with PMUs, with standalone measurements generator.
-
 PowerMarieEdu is intended as a simulation tool for researchers, that is easy to use and integrate into other tools.
+
+The software package provides the solution of the AC and DC power flow, the non-linear and DC state estimation, as well as the linear state estimation only with PMUs, with standalone measurements generator.
 
 ### Modules
 
