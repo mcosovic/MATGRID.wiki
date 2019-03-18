@@ -22,6 +22,6 @@
 [StateEstimationOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Run-Settings
 [StateEstimationSet]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Play-with-Sets
 
-[StateGenerator]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-with-Built-in-Measurements-Generator
-[StateGeneratorInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-with-Measurements-Generator-Input-Data
-[StateGeneratorOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-with-Measurements-Generator-Run-Settings
+[StateGenerator]: https://github.com/mcosovic/PowerMarieEdu/wiki/Measurement-Generator
+[StateGeneratorInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/Measurement-Generator-Input-Data
+[StateGeneratorOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/Measurement-Generator-Run-Settings
