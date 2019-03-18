@@ -1,9 +1,9 @@
-The module uses the AC power flow analysis to generate measurement values. Standalone measurement generator receives inputs for measurement variances, and inputs for measurement sets, to produce measurement data. The settings should be given as input arguments of the `leeloo` function in the m-file `generator.m`.
+As an option, it is possible to change measurement variances, which will produce new measurement values.
 
 ### Examples:
 ```
-leeloo('data5_6', 'pmuOptimal', 'pmuUnique', 1e-12');
-leeloo('data5_6', 'legDevice', [10 0 4 0], 'legUnique', 1e-4);
+leeloo('data5_6', 'pmuUnique', 1e-12');
+leeloo('data5_6', 'legUnique', 1e-4);
 ```
 
 ### Syntax:
