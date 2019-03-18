@@ -13,8 +13,8 @@ Bus data is located in `data.system.bus` with the structure as follows.
 | --- | --- | --- |
 | 1 | bus number | 
 | 2 | bus type | 
-| 3  | initial voltage angle | degree 
-| 4  | initial voltage magnitude | per-unit 
+| 3  | initial voltage magnitude | per-unit 
+| 4  | initial voltage angle | degree 
 | 5 | load real power injection | MW 
 | 6 | load reactive power injection | MVAr 
 | 7 | shunt element (equivalent active power) | MW 
