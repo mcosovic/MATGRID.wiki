@@ -3,6 +3,9 @@ As an option, it is possible to change measurement sets.
 ### Examples:
 ```
 leeloo('data5_6', 'nonlinear', 'legRedundancy', 4);
+leeloo('data5_6', 'pmu', 'pmuOptimal');
+leeloo('data5_6', 'nonlinear', 'pmuDevice' 4, 'legDevice', [10 0 4 3]);
+
 ```
 
 ### Syntax:
