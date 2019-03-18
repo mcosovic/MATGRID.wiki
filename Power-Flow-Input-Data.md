@@ -1,4 +1,4 @@
-The input data are located in the **data_power_grid** directory, as the mat-file with the struct variable `data`. The power system data is given in the variable `data.system`, with variables bus, generator, line, inTransformer, shiftTransformer, and baseMVA.  
+The input data are located in the **data** directory, as the mat-file with the struct variable `data`. The power system data is given in the variable `data.system`, with variables bus, generator, line, inTransformer, shiftTransformer, and baseMVA.  
 
 The minimum amount of information with each instance of the data structure to run the module requires bus and one of the variables line, inTransformer and shiftTransformer. 
 
