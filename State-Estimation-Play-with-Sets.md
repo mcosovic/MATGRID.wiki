@@ -1,11 +1,10 @@
-As an option, it is possible to change measurement sets.
+Play with sets represents an additional option of the state estimation module. It allows changing of active sets of measurements according to different settings.
 
 ### Examples:
 ```
 leeloo('data5_6', 'nonlinear', 'legRedundancy', 4);
 leeloo('data5_6', 'pmu', 'pmuOptimal');
 leeloo('data5_6', 'nonlinear', 'pmuDevice' 4, 'legDevice', [10 0 4 3]);
-
 ```
 
 ### Syntax:
@@ -14,7 +13,7 @@ leeloo(DATA, METHOD, START, DISPLAY, EXPORT, SET)
 ```
 
 ### Description:
- - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT, SET) allows to show results and export models
+ - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT, SET) defines measurment set, active and inactive measurments 
 
 ### Input Arguments:
 
