@@ -8,13 +8,10 @@ leeloo('data5_6', 'legUnique', 1e-4);
 
 ### Syntax:
 ```
-leeloo(DATA, LIMITS, SET)
-leeloo(DATA, LIMITS, SET, VARIANCE)
-
+leeloo(DATA, METHOD, START, DISPLAY, EXPORT, SET, VARIANCE)
 ```
 ### Description:
-  - leeloo(DATA, LIMITS, SET) defines measurment set, active and inactive measurments 
-  - leeloo(DATA, LIMITS, SET, VARIANCE) defines measurment variances
+  - leeloo(DATA, METHOD, START, DISPLAY, EXPORT, SET, VARIANCE) defines measurment variances
 
 
 ### Input Arguments:
