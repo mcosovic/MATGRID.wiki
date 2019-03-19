@@ -10,8 +10,8 @@ leeloo('data5_6', 'legDevice', [10 0 4 0], 'legUnique', 1e-4);
 ```
 leeloo(DATA, LIMITS, SET)
 leeloo(DATA, LIMITS, SET, VARIANCE)
-
 ```
+
 ### Description:
   - leeloo(DATA, LIMITS, SET) defines measurment set, active and inactive measurments 
   - leeloo(DATA, LIMITS, SET, VARIANCE) defines measurment variances
