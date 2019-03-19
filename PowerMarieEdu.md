@@ -9,4 +9,4 @@ There are three main modules:
 
 2. **State Estimation** - using the executive m-file `state_estimation.m` runs the non-linear, DC and PMU state estimation, where measurement variances and sets can be changed
    
-3. **Standalone Measurement Generator** - using the executive m-file `generator.m` runs the AC power flow analysis, and generates a set of measurements, feel free to play with the obtained measurements using the state estimation module
+3. **Standalone Measurement Generator** - using the executive m-file `generator.m` generates a set of measurements according to the AC power flow analysis, feel free to play with the obtained measurements using the state estimation module
