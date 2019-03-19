@@ -5,7 +5,7 @@ Although the syntax is given in a certain order, for methodological reasons, onl
 ### Examples:
 ```
 leeloo('data5_6', 'nonlinear', 'bus');
-leeloo('data5_6', 'nonlinear', 'warm', 'bus', 'branch');
+leeloo('data5_6', 'nonlinear', 'warm', 'bad', 'bus', 'branch');
 leeloo('data5_6', 'dc', 'bus', 'save');
 ```
 
@@ -13,12 +13,14 @@ leeloo('data5_6', 'dc', 'bus', 'save');
 ```
 leeloo(DATA, METHOD)
 leeloo(DATA, METHOD, START)
-leeloo(DATA, METHOD, START, DISPLAY, EXPORT) 
+leeloo(DATA, METHOD, START, BAD)
+leeloo(DATA, METHOD, START, BAD, DISPLAY, EXPORT) 
 ```
 ### Description:
  - leeloo(DATA, METHOD) computes the state estimation problem
  - leeloo(DATA, METHOD, START) initialize the Gauss-Newton Method
- - leeloo(DATA, METHOD, START, DISPLAY, EXPORT) allows to show results and export models
+ - leeloo(DATA, METHOD, START, BAD) bad data detection and identification
+ - leeloo(DATA, METHOD, START, BBAD, DISPLAY, EXPORT) allows to show results and export models
 
 ### Input Arguments:
 
@@ -49,6 +51,14 @@ START
   |`'exact'`| the initial point is defined from the exact values, if those exist
   |`'flat',value`| `value = [x y]`, unique initial values for voltage angles (x) in degree and magnitude (y) in per-unit, default setting: `value = [0 1]` 
   |`'random',value`| `value = [x y z v]`, random perturbation between the minimum (x) and maximum (z) values of voltage angles in degrees, and minimum (z) and maximum (v) values of voltage magnitudes in per-units, default setting: `value = [-0.5 0.5 0.95 1.05]` 
+
+<br>
+</br>
+START
+
+  | Command | Description
+  | --- | --- |
+  |`'bad',value`| `value = x`, dad data detection and identification according to the identification threshold (x) 
 
 <br>
 </br>
