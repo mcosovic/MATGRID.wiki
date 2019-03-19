@@ -2,6 +2,8 @@ PowerMarieEdu is intended as a simulation tool for researchers, that is easy to 
 
 The software package provides the solution of the AC and DC power flow, the non-linear and DC state estimation, as well as the linear state estimation only with PMUs, with standalone measurement generator.
 
+Besides the state estimation algorithm, we implemented bad data detection and identification routine using the largest normalized residual test.
+
 ### Modules
 
 There are three main modules:
