@@ -9,7 +9,7 @@ leeloo('data5_6', 'nonlinear', 'pmuDevice' 4, 'legDevice', [10 0 4 3]);
 
 ### Syntax:
 ```
-leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT, ) 
+leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) 
 ```
 
 ### Description:
