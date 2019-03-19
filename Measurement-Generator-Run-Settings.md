@@ -62,8 +62,9 @@ VARIANCE
   |`'legType',value`| `value = [x y z v p q]`, defining variances over the subset of legacy measurements [active flow], [reactive flow], [current magnitude], [active injection], [reactive injection], [voltage magnitude], default setting `value = [1e-6 1e-8 1e-8 1e-6 1e-8 1e-8]`  
 
 Note, except for the first input, the order of other inputs is arbitrary, as well as their appearance.
+
 <p align="center">
-<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/generator_chart.svg"  width=100%>
+<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/generator_chart.svg"  width=90%>
 </p>
 
 ### References
