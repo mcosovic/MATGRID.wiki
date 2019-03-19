@@ -58,7 +58,7 @@ BAD
 
   | Command | Description
   | --- | --- |
-  |`'bad',value`| `value = x`, dad data detection and identification according to the identification threshold (x), default setting: `value = 3`
+  |`'bad',value`| `value = x`, bad data detection and identification according to the identification threshold (x), default setting: `value = 3`
 
 <br>
 </br>
