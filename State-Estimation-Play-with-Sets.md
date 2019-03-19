@@ -9,11 +9,11 @@ leeloo('data5_6', 'nonlinear', 'pmuDevice' 4, 'legDevice', [10 0 4 3]);
 
 ### Syntax:
 ```
-leeloo(DATA, METHOD, START, DISPLAY, EXPORT, SET) 
+leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT, ) 
 ```
 
 ### Description:
- - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT, SET) defines measurment set, active and inactive measurments 
+ - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) defines measurment set, active and inactive measurments 
 
 ### Input Arguments:
 
