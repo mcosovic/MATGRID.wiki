@@ -65,6 +65,8 @@ METHOD
   | --- | --- |
   |`'save'`| save data display
 
+
+### Flowchart
 <p align="center">
 <img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.png">
 </p>
