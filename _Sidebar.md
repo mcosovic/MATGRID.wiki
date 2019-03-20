@@ -20,7 +20,7 @@
 
 [StateEstimation]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation
 [StateEstimationInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Input-Data
-[StateEstimationOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Run-Settings
+[StateEstimationOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Main-Run-Settings
 [StateEstimationSet]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Play-with-Sets
 [StateEstimationVar]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Play-with-Variances
 
