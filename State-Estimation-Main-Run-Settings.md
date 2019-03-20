@@ -18,10 +18,12 @@ leeloo(DATA, METHOD, START, BAD)
 leeloo(DATA, METHOD, START, BAD, DISPLAY, EXPORT) 
 ```
 ### Description:
- - leeloo(DATA, METHOD) computes the state estimation problem
- - leeloo(DATA, METHOD, START) initialize the Gauss-Newton Method
- - leeloo(DATA, METHOD, START, BAD) bad data detection and identification
- - leeloo(DATA, METHOD, START, BBAD, DISPLAY, EXPORT) allows to show results and export models
+```
+leeloo(DATA, METHOD) computes the state estimation problem
+leeloo(DATA, METHOD, START) initializes the Gauss-Newton Method
+leeloo(DATA, METHOD, START, BAD) bad data processing
+leeloo(DATA, METHOD, START, BBAD, DISPLAY, EXPORT) showing results and export models
+```
 
 ### Input Arguments:
 
