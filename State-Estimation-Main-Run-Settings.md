@@ -6,7 +6,7 @@ Although the syntax is given in a certain order, for methodological reasons, onl
 ```
 leeloo('data5_6', 'nonlinear', 'main');
 leeloo('data5_6', 'nonlinear', 'warm', 'bad', [3 5] 'main', 'flow');
-leeloo('data5_6', 'pmu', 'pmuOptimal', 'estimate');
+leeloo('data5_6', 'pmu', 'bad', 'estimate');
 leeloo('data5_6', 'dc', 'estimate', 'save');
 ```
 
