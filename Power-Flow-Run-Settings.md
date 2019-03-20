@@ -66,5 +66,5 @@ METHOD
   |`'save'`| save data display
 
 <p align="center">
-<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.svg"  width=90%>
+<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.png">
 </p>
