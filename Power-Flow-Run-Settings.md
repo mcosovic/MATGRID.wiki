@@ -67,6 +67,7 @@ METHOD
 
 
 ### Flowchart
+The power flow flowchart depicts the algorithm process process according to user settings.
 <p align="center">
 <img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/power_flow_chart.png">
 </p>
