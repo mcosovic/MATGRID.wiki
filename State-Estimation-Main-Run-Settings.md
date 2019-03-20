@@ -4,10 +4,10 @@ Although the syntax is given in a certain order, for methodological reasons, onl
 
 ### Examples:
 ```
-leeloo('data5_6', 'nonlinear', 'bus');
+leeloo('data5_6', 'nonlinear', 'main');
 leeloo('data5_6', 'nonlinear', 'warm', 'bad', [3 5] 'main', 'flow');
 leeloo('data5_6', 'pmu', 'pmuOptimal', 'estimate');
-leeloo('data5_6', 'dc', 'bus', 'save');
+leeloo('data5_6', 'dc', 'estimate', 'save');
 ```
 
 ### Syntax:
@@ -70,8 +70,8 @@ DISPLAY
 
   | Command | Description 
   | --- | --- |
-  |`'bus'`| bus data display 
-  |`'branch'`| branch data display
+  |`'main'`| bus data display 
+  |`'flow'`| power flow data display
   |`'estimate'`| estimation data display 
   |`'error'`| evaluation data display
 
