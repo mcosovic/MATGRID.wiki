@@ -65,7 +65,7 @@ Note, except for the first input, the order of other inputs is arbitrary, as wel
 
 
 <p align="center">
-<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/generator_chart.svg"  width=90%>
+<img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/generator_chart.png?raw=true"  width=90%>
 </p>
 
 ### References
