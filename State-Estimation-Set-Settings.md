@@ -1,4 +1,4 @@
-Play with sets represents an additional option of the state estimation module. It allows changing of active sets of measurements according to different settings.
+The set settings represent an additional option of the state estimation module. It allows changing of active sets of measurements according to different settings.
 
 ### Examples:
 ```
