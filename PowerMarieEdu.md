@@ -1,8 +1,13 @@
 PowerMarieEdu is intended as a simulation tool for researchers and educators that is easy-to-use MATLAB package, with source code released under MIT License. It allows a variety of display and manipulation options.
 
-The software package provides the solution of the AC and DC power flow, the non-linear and DC state estimation, as well as the linear state estimation only with PMUs, with standalone measurement generator.
-
-Besides the state estimation algorithms, we implemented the bad data detection and identification routine using the largest normalized residual test.
+The software package includes:
+ - AC power flow analysis
+ - DC power flow analysis
+ - non-linear state estimation
+ - linear DC state estimation
+ - linear state estimation only with PMUs
+ - optimal PMU placment
+ - bad data processing
 
 ### Modules
 
