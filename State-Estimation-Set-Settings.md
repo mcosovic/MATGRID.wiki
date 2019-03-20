@@ -14,7 +14,9 @@ leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT)
 ```
 
 ### Description:
- - leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) defines measurment set, active and inactive measurments 
+```
+leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) defines measurment set
+```
 
 ### Input Arguments:
 
