@@ -5,7 +5,7 @@
   * [Run Settings][PowerFlowOptions]
 * [State Estimation][StateEstimation]
   * [Input Data][StateEstimationInputs]
-  * [Run Settings][StateEstimationOptions]
+  * [Main Run Settings][StateEstimationOptions]
   * [Set Play][StateEstimationSet]
   * [Variance Play][StateEstimationVar]
 * [Measurement Generator][StateGenerator]
