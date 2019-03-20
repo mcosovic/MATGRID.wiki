@@ -2,10 +2,10 @@ Play with sets represents an additional option of the state estimation module. I
 
 ### Examples:
 ```
-leeloo('data5_6', 'nonlinear', 'legRedundancy', 4);
-leeloo('data5_6', 'pmu', 'pmuOptimal');
-leeloo('data5_6', 'nonlinear', 'pmuDevice' 4, 'legDevice', [10 0 4 3]);
-leeloo('data5_6', 'dc', 'bad', [100 4], 'legRedundancy', 5);
+leeloo('data5_6', 'nonlinear', 'legRedundancy', 4, 'main');
+leeloo('data5_6', 'pmu', 'pmuOptimal', 'estimate');
+leeloo('data5_6', 'nonlinear', 'pmuDevice' 4, 'legDevice', [10 0 4 3], 'main');
+leeloo('data5_6', 'dc', 'bad', [100 4], 'legRedundancy', 5, 'estimate');
 ```
 
 ### Syntax:
