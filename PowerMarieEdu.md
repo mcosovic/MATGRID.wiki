@@ -12,8 +12,8 @@ The software package, inter alia, includes:
 ### Modules
 
 There are three main modules:
-1. **Power Flow** - using the executive m-file `power_flow.m` runs the AC and DC power flow analysis
+1. **Power Flow** - using the executive m-file `power_flow.m` runs the AC and DC power flow analysis,
 
-2. **State Estimation** - using the executive m-file `state_estimation.m` runs the non-linear, DC and PMU state estimation, where measurement variances and sets can be changed
+2. **State Estimation** - using the executive m-file `state_estimation.m` runs the non-linear, DC and PMU state estimation, where measurement variances and sets can be changed,
    
-3. **Standalone Measurement Generator** - using the executive m-file `generator.m` generates a set of measurements according to the AC power flow analysis, feel free to play with the obtained measurements using the state estimation module
+3. **Standalone Measurement Generator** - using the executive m-file `generator.m` generates a set of measurements according to the AC power flow analysis, feel free to play with the obtained measurements using the state estimation module.
