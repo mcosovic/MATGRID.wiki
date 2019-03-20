@@ -7,7 +7,7 @@ First, the system base power is defined in (MVA) using `data.system.baseMVA`, an
 <br>
 </br>
 
-Bus data is located in `data.system.bus` with the structure as follows.
+Bus data are located in `data.system.bus` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
@@ -25,7 +25,7 @@ Bus data is located in `data.system.bus` with the structure as follows.
 <br>
 </br>
 
-Generator data is located in `data.system.generator` with the structure as follows.
+Generator data are located in `data.system.generator` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
@@ -40,7 +40,7 @@ Generator data is located in `data.system.generator` with the structure as follo
 <br>
 </br>
 
-Transmission line data is located in `data.system.line` with the structure as follows.
+Transmission line data are located in `data.system.line` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
@@ -54,7 +54,7 @@ Transmission line data is located in `data.system.line` with the structure as fo
 <br>
 </br>
 
-In-phase transformer data is located in `data.system.inTransformer` with the structure as follows.
+In-phase transformer data are located in `data.system.inTransformer` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
@@ -69,7 +69,7 @@ In-phase transformer data is located in `data.system.inTransformer` with the str
 <br>
 </br>
 
-Phase-shifting transformer data is located in `data.system.shiftTransformer` with the structure as follows.
+Phase-shifting transformer data are  located in `data.system.shiftTransformer` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
