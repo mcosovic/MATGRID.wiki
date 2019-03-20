@@ -16,9 +16,9 @@ leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT);
 
 ### Description:
 ```
- - leeloo(DATA, METHOD) computes power flow problem
- - leeloo(DATA, METHOD, LIMIT) considering reactive power and voltage magnitude constraints
- - leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT) allows to show results and export models
+leeloo(DATA, METHOD) computes power flow problem
+leeloo(DATA, METHOD, LIMIT) considering reactive power and voltage magnitude limits
+leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT) allows to show results and export models
 ```
 
 ### Input Arguments:
