@@ -1,6 +1,6 @@
 PowerMarieEdu is intended as a simulation tool for researchers and educators that is easy-to-use MATLAB package, with source code released under MIT License. It allows a variety of display and manipulation options.
 
-The software package includes:
+The software package, inter alia, includes:
  - AC power flow analysis
  - DC power flow analysis
  - non-linear state estimation
