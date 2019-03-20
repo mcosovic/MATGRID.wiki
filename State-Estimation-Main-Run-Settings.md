@@ -5,7 +5,8 @@ Although the syntax is given in a certain order, for methodological reasons, onl
 ### Examples:
 ```
 leeloo('data5_6', 'nonlinear', 'bus');
-leeloo('data5_6', 'nonlinear', 'warm', 'bad', 'bus', 'branch');
+leeloo('data5_6', 'nonlinear', 'warm', 'bad', [3 5] 'main', 'flow');
+leeloo('data5_6', 'pmu', 'pmuOptimal', 'estimate');
 leeloo('data5_6', 'dc', 'bus', 'save');
 ```
 
