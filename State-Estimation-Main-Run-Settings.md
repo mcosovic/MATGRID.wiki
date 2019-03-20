@@ -61,8 +61,8 @@ BAD
 
   | Command | Description
   | --- | --- |
-  |`'bad',value`| `value = x`, bad data detection and identification according to the identification threshold (x), default setting: `value = 3`
-  |`'bad',value`| `value = [x y]`, bad data detection and identification according to the identification threshold (x), with the maximum number of passes (y) throughout the state estimation algorithm
+  |`'bad',value`| `value = x`, bad data processing according to the identification threshold (x), default setting: `value = 3`
+  |`'bad',value`| `value = [x y]`, bad dataprocessing  according to the identification threshold (x), with the maximum number of passes (y) throughout the state estimation algorithm
 
 <br>
 </br>
