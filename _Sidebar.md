@@ -7,7 +7,7 @@
   * [Input Data][StateEstimationInputs]
   * [Main Run Settings][StateEstimationOptions]
   * [Set Settings][StateEstimationSet]
-  * [Variance Play][StateEstimationVar]
+  * [Variance Settings][StateEstimationVar]
 * [Measurement Generator][StateGenerator]
   * [Input Data][StateGeneratorInputs]
   * [Run Settings][StateGeneratorOptions]
@@ -22,7 +22,7 @@
 [StateEstimationInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Input-Data
 [StateEstimationOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Main-Run-Settings
 [StateEstimationSet]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Set-Settings
-[StateEstimationVar]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Play-with-Variances
+[StateEstimationVar]: https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Variance-Settings
 
 [StateGenerator]: https://github.com/mcosovic/PowerMarieEdu/wiki/Measurement-Generator
 [StateGeneratorInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/Measurement-Generator-Input-Data
