@@ -6,7 +6,7 @@ The minimum amount of information with each instance of the data structure to ru
 
 </br>
 
-Power flow measurement data is located in `data.legacy.flow` with the structure as follows.
+Power flow measurement data are located in `data.legacy.flow` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
@@ -24,7 +24,7 @@ Power flow measurement data is located in `data.legacy.flow` with the structure 
 <br>
 </br>
 
-Line current magnitude measurement data is located in `data.legacy.current` with the structure as follows.
+Line current magnitude measurement data are located in `data.legacy.current` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
@@ -38,7 +38,7 @@ Line current magnitude measurement data is located in `data.legacy.current` with
 <br>
 </br>
 
-Power injection measurement data is located in `data.legacy.injection` with the structure as follows.
+Power injection measurement data are located in `data.legacy.injection` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
@@ -55,7 +55,7 @@ Power injection measurement data is located in `data.legacy.injection` with the 
 <br>
 </br>
 
-Bus voltage magnitude measurement data is located in `data.legacy.voltage` with the structure as follows.
+Bus voltage magnitude measurement data are located in `data.legacy.voltage` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
@@ -70,7 +70,7 @@ Bus voltage magnitude measurement data is located in `data.legacy.voltage` with 
 
 </br>
 
-Line current phasor measurement data is located in `data.pmu.current` with the structure as follows.
+Line current phasor measurement data are located in `data.pmu.current` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
@@ -88,7 +88,7 @@ Line current phasor measurement data is located in `data.pmu.current` with the s
 <br>
 </br>
 
-Bus voltage phasor measurement data is located in `data.pmu.voltage` with the structure as follows.
+Bus voltage phasor measurement data are located in `data.pmu.voltage` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
