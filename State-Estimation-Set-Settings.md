@@ -10,7 +10,7 @@ leeloo('data5_6', 'dc', 'bad', [100 4], 'legRedundancy', 5, 'estimate');
 
 ### Syntax:
 ```
-leeloo(DATA, METHOD, START, SET, DISPLAY, EXPORT) 
+leeloo(DATA, METHOD, START, BAD, SET, DISPLAY, EXPORT) 
 ```
 
 ### Description:
