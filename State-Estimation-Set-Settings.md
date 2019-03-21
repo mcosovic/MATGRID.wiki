@@ -3,7 +3,7 @@ The set settings represent an additional option of the state estimation module. 
 ### Examples:
 ```
 leeloo('data5_6', 'nonlinear', 'legRedundancy', 4, 'main');
-leeloo('data5_6', 'nonlinear', 'warm', 'bad', 'pmuDevice' 4, 'legRedundancy', 4, 'main');
+leeloo('data5_6', 'nonlinear', 'warm', 'bad', 'pmuDevice', 4, 'legRedundancy', 4, 'main');
 leeloo('data5_6', 'pmu', 'bad', 'pmuOptimal', 'estimate');
 leeloo('data5_6', 'dc', 'legDevice', [10 0 4 3], 'estimate', 'save');
 ```
