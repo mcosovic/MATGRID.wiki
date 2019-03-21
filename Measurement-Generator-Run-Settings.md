@@ -13,9 +13,10 @@ leeloo(DATA, LIMITS, SET, VARIANCE)
 ```
 
 ### Description:
-  - leeloo(DATA, LIMITS, SET) defines measurment set, active and inactive measurments 
-  - leeloo(DATA, LIMITS, SET, VARIANCE) defines measurment variances
-
+```
+leeloo(DATA, LIMITS, SET) defines measurment set, active and inactive measurements
+leeloo(DATA, LIMITS, SET, VARIANCE) defines measurement values
+```
 
 ### Input Arguments:
 
