@@ -1,5 +1,7 @@
 The state estimation settings should be given as input arguments of the `leeloo` function in the m-file `state_estimation.m`. Here, we are given the main settings to run the module, and we draw your attention to the additional settings, where measurement values and sets can be changed.
 
+The state estimation algorithms (`METHOD`) use the weighted least-squares estimation by default settings, but it is also possible to use the least absolute value estimation.
+
 Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear as the first input argument, and the order of other inputs is arbitrary, as well as their appearance. 
 
 ### Examples:
