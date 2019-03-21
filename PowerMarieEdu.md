@@ -6,6 +6,7 @@ The software package, inter alia, includes:
  - non-linear state estimation,
  - linear DC state estimation,
  - linear state estimation only with PMUs,
+ - least absolute value state estimation, 
  - optimal PMU placement,
  - bad data processing.
 
