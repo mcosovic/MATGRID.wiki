@@ -11,7 +11,7 @@ The linear state estimation only with PMUs is implemented using the following fe
  - phasor measurements are transformed from polar to rectangular coordinates,
  - the covariance matrix is transformed from polar to rectangular coordinates.
  
-The state estimation algorithms use the weighted least-squares estimation by default setting, but it is also possible to use the least absolute value estimation. 
+The state estimation algorithms use the weighted least-squares estimation by default settings, but it is also possible to use the least absolute value estimation. 
 
 Besides state estimation algorithms, we have implemented the bad data processing using the largest normalized
 residual test. The routine proceeds with bad data analysis after the estimation process is finished, in the repetitive process of identifying and eliminating bad data measurements one after another.
