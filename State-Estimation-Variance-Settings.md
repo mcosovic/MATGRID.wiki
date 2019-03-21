@@ -16,7 +16,7 @@ leeloo(..., VARIANCE)
 ```
 ### Description:
 ```
-leeloo(..., VARIANCE) defines measurement values
+leeloo(..., VARIANCE) defines measurement values according to variances
 ```
 
 ### Input Arguments:
