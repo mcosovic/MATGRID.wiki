@@ -12,4 +12,4 @@ The linear state estimation only with PMUs is implemented using the following fe
  - the covariance matrix is transformed from polar to rectangular coordinates.
  
 Besides state estimation algorithms, we have implemented the bad data processing using the largest normalized
-residual test. The routine proceeds with bad data analysis after the estimation process is finished, in the repetitive process of identifying and eliminating bad data measurements one after another.
+residual test [1, Sec. 5.7]. The routine proceeds with bad data analysis after the estimation process is finished, in the repetitive process of identifying and eliminating bad data measurements one after another.
