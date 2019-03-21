@@ -12,11 +12,11 @@ leeloo('data5_6', 'dc', 'legDevice', [10 0 4 0], 'legUnique', 'estimate', 'save'
 
 ### Syntax:
 ```
-leeloo(DATA, METHOD, START, BAD, SET, VARIANCE, DISPLAY, EXPORT)
+leeloo(..., VARIANCE)
 ```
 ### Description:
 ```
-leeloo(DATA, METHOD, START, BAD, SET, VARIANCE, DISPLAY, EXPORT) defines measurement values
+leeloo(..., VARIANCE) defines measurement values
 ```
 
 ### Input Arguments:
