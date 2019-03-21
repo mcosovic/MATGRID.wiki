@@ -7,7 +7,7 @@ The software package, inter alia, includes:
  - linear DC state estimation,
  - linear state estimation only with PMUs,
  - least absolute value state estimation, 
- - optimal PMU placement,
+ - optimal PMU placement [1],
  - bad data processing.
 
 ### Modules
@@ -18,3 +18,6 @@ There are three main modules:
  - **State Estimation** - using the executive m-file `state_estimation.m` runs the non-linear, DC and PMU state estimation, where measurement variances and sets can be changed;
    
  - **Standalone Measurement Generator** - using the executive m-file `generator.m` generates a set of measurements according to the AC power flow analysis.
+
+### References
+[1] B. Gou, “Optimal placement of PMUs by integer linear programming,” IEEE Trans. Power Syst., vol. 23, no. 3, pp. 1525–1526, Aug. 2008.
