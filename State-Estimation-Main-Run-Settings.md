@@ -43,6 +43,8 @@ METHOD
   |`'nonlinear'`| non-linear state estimation 
   |`'pmu'`| linear state estimation only with PMUs
   |`'dc'`| DC state estimation 
+  ||  
+  |`METHOD,'lav'`| nonlinear, DC, or PMU least absolute value state estimation 
 
 <br>
 </br>
