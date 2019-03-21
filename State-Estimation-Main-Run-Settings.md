@@ -88,6 +88,6 @@ EXPORT
 ### Flowchart
 The state estimation flowchart depicts the algorithm process according to main and additional user settings.
 <p align="center">
-<a href="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/state_estimation_chart.svg" target="_blank"> 
+<a href="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/state_estimation_chart.svg" target="_blank" rel="noopener"> 
 <img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/state_estimation_chart.svg">
 </p>
