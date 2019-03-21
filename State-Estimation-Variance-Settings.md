@@ -1,5 +1,7 @@
 The variance settings represent an additional option of the state estimation module. It allows changing of measurement values according to defined variances. To successfully execute the routine, exact values of electrical quantities must be known and given in the input [variables](https://github.com/mcosovic/PowerMarieEdu/wiki/State-Estimation-Input-Data). 
 
+Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear as the first input argument, and the order of other inputs is arbitrary, as well as their appearance. 
+
 ### Examples:
 ```
 leeloo('data5_6', 'nonlinear', 'legRedundancy', 4, 'legUnique', 1e-4, 'main');
@@ -30,5 +32,3 @@ VARIANCE
   |`'legUnique',value`| `value = x`, applied unique variance (x) over all legacy measurements, default setting: `value = 1e-8`
  |`'legRandom',value`| `value = [x y]`, randomized variances within limits (x) and (y) applied over all legacy measurements, default setting: `value = [1e-9 1e-8]`
   |`'legType',value`| `value = [x y z v p q]`, defining variances over the subset of legacy measurements [active flow], [reactive flow], [current magnitude], [active injection], [reactive injection], [voltage magnitude], default setting `value = [1e-6 1e-8 1e-8 1e-6 1e-8 1e-8]`  
-
-Note, except for the first input, the order of other inputs is arbitrary, as well as their appearance.
