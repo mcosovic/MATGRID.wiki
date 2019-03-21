@@ -7,7 +7,7 @@ The software package, inter alia, includes:
  - linear DC state estimation,
  - linear state estimation only with PMUs,
  - optimal PMU placement,
- - bad data processing,
+ - bad data processing.
 
 ### Modules
 
