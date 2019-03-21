@@ -8,7 +8,7 @@ The software package, inter alia, includes:
  - linear state estimation only with PMUs,
  - least absolute value state estimation [1, Sec. 6.5], 
  - optimal PMU placement [2],
- - bad data processing [1, Sec. 5.7].
+ - bad data processing
 
 ### Modules
 
