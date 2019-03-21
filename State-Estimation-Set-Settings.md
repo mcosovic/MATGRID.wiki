@@ -12,12 +12,12 @@ leeloo('data5_6', 'dc', 'legDevice', [10 0 4 0], 'estimate', 'save');
 
 ### Syntax:
 ```
-leeloo(DATA, METHOD, START, BAD, SET, DISPLAY, EXPORT) 
+leeloo(..., SET) 
 ```
 
 ### Description:
 ```
-leeloo(DATA, METHOD, START, BAD, SET, DISPLAY, EXPORT) defines measurment set
+leeloo(..., SET) defines measurement set, active and inactive measurements
 ```
 
 ### Input Arguments:
