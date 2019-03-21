@@ -3,20 +3,19 @@ The variance settings represent an additional option of the state estimation mod
 ### Examples:
 ```
 leeloo('data5_6', 'nonlinear', 'legRedundancy', 4, 'legUnique', 1e-4, 'main');
-leeloo('data5_6', 'nonlinear', 'warm', 'bad', 'legRedundancy', 4, 'legRandom', [] 'main');
-leeloo('data5_6', 'pmu', 'bad', 'pmuOptimal', 'estimate');
-leeloo('data5_6', 'dc', 'legDevice', [10 0 4 0], 'estimate', 'save');
-leeloo('data5_6', 'pmuUnique', 1e-12');
-leeloo('data5_6', 'legUnique', 1e-4);
+leeloo('data5_6', 'nonlinear', 'warm', 'bad', 'legRedundancy', 'legRandom', 'main');
+leeloo('data5_6', 'pmu', 'bad', 'pmuOptimal', 'pmuType', 'estimate');
+leeloo('data5_6', 'dc', 'legDevice', [10 0 4 0], 'legUnique', 'estimate', 'save');
 ```
 
 ### Syntax:
 ```
-leeloo(DATA, METHOD, START, SET, VARIANCE, DISPLAY, EXPORT)
+leeloo(DATA, METHOD, START, BAD, SET, VARIANCE, DISPLAY, EXPORT)
 ```
 ### Description:
-  - leeloo(DATA, METHOD, START, SET, VARIANCE, DISPLAY, EXPORT) defines measurment values 
-
+```
+leeloo(DATA, METHOD, START, BAD, SET, VARIANCE, DISPLAY, EXPORT) defines measurment values 
+```
 
 ### Input Arguments:
 
