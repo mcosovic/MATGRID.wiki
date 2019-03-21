@@ -1,5 +1,7 @@
 The set settings represent an additional option of the state estimation module. It allows changing of active sets of measurements according to different settings.
 
+Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear as the first input argument, and the order of other inputs is arbitrary, as well as their appearance. 
+
 ### Examples:
 ```
 leeloo('data5_6', 'nonlinear', 'legRedundancy', 4, 'main');
