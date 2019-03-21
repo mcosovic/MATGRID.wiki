@@ -1,14 +1,14 @@
 The module runs the non-linear and DC state estimation, as well as the linear state estimation only with PMUs. The non-linear state estimation routine uses the Gauss-Newton method. 
 
 The non-linear state estimation is implemented using the following features:
- - the state vector is given in the polar coordinate system
- - phasor measurements are given in the polar coordinate system
- - measurement errors are uncorrelated 
+ - the state vector is given in the polar coordinate system,
+ - phasor measurements are given in the polar coordinate system,
+ - measurement errors are uncorrelated. 
 
 The linear state estimation only with PMUs is implemented using the following features:
- - the state vector is given in the rectangular coordinate system
- - phasor measurements are transformed from polar to rectangular coordinates
- - the covariance matrix is transformed from polar to rectangular coordinates
+ - the state vector is given in the rectangular coordinate system,
+ - phasor measurements are transformed from polar to rectangular coordinates,
+ - the covariance matrix is transformed from polar to rectangular coordinates.
  
 Besides state estimation algorithms, we have implemented the bad data processing using the largest normalized
 residual test. The routine proceeds with bad data analysis after the estimation process is finished, in the repetitive process of identifying and eliminating bad data measurements one after another.
