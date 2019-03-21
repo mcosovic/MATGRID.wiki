@@ -14,7 +14,7 @@ The linear state estimation only with PMUs is implemented using the following fe
 Besides state estimation algorithms, we have implemented the bad data processing using the largest normalized
 residual test [1, Sec. 5.7]. The routine proceeds with bad data analysis after the estimation process is finished, in the repetitive process of identifying and eliminating bad data measurements one after another.
 
-To achieve global observability of the power system only with PMUs, we implemented the optimal placement algorithm given in [2].
+Finally, to achieve global observability of the power system only with PMUs, we implemented the optimal placement algorithm given in [2].
 
 #### References
 [1] A. Abur and A. Exposito, “Power System State Estimation: Theory and Implementation,” ser. Power Engineering. Taylor & Francis, 2004.
