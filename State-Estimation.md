@@ -1,6 +1,7 @@
-The module runs the non-linear and DC state estimation, as well as the linear state estimation only with PMUs. The non-linear state estimation routine uses the Gauss-Newton method. 
+The module runs the non-linear and DC state estimation, as well as the linear state estimation only with PMUs. 
 
 The non-linear state estimation is implemented using the following features:
+ - solving using the Gauss-Newton method,
  - the state vector is given in the polar coordinate system,
  - phasor measurements are given in the polar coordinate system,
  - measurement errors are uncorrelated. 
@@ -12,3 +13,5 @@ The linear state estimation only with PMUs is implemented using the following fe
  
 Besides state estimation algorithms, we have implemented the bad data processing using the largest normalized
 residual test. The routine proceeds with bad data analysis after the estimation process is finished, in the repetitive process of identifying and eliminating bad data measurements one after another.
+
+The state estimation algorithms use the weighted least-squares estimation by default setting, but it is also possible to use the least absolute value estimation. 
