@@ -64,6 +64,8 @@ VARIANCE
  |`'legRandom',value`| `value = [x y]`, randomized variances within limits (x) and (y) applied over all legacy measurements, default setting: `value = [1e-9 1e-8]`
   |`'legType',value`| `value = [x y z v p q]`, defining variances over the subset of legacy measurements [active flow], [reactive flow], [current magnitude], [active injection], [reactive injection], [voltage magnitude], default setting `value = [1e-6 1e-8 1e-8 1e-6 1e-8 1e-8]`  
 
+### Flowchart
+The measurement generator flowchart depicts the algorithm process according to user settings.
 <p align="center">
 <img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/generator_chart.svg">
 </p>
