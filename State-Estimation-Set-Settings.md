@@ -27,7 +27,7 @@ SET
 
   | Command | Description 
   | --- | --- 
-  |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements [1]   
+  |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements   
   |`'pmuRedundancy',value`| `value = x`, randomize phasor measurements according to redundancy (x), default setting: `maximum value of legacy redundancy`
   |`'pmuDevice',value`| `value = x`, enables phasor measurements according to number of measurement devices (x) placed on buses, default setting: `all PMUs are active`
   |`'legRedundancy',value`| `value = x`, randomize legacy measurements according to redundancy (x), default setting: `maximum value of phasor redundancy`
