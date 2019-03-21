@@ -14,7 +14,7 @@ leeloo(DATA, METHOD, START, BAD, SET, VARIANCE, DISPLAY, EXPORT)
 ```
 ### Description:
 ```
-leeloo(DATA, METHOD, START, BAD, SET, VARIANCE, DISPLAY, EXPORT) defines measurment values 
+leeloo(DATA, METHOD, START, BAD, SET, VARIANCE, DISPLAY, EXPORT) defines measurement values 
 ```
 
 ### Input Arguments:
