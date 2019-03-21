@@ -1,7 +1,7 @@
 The module runs the non-linear and DC state estimation, as well as the linear state estimation only with PMUs. 
 
 The non-linear state estimation is implemented using the following features:
- - solving using the Gauss-Newton method,
+ - solving by the Gauss-Newton method,
  - the state vector is given in the polar coordinate system,
  - phasor measurements are given in the polar coordinate system,
  - measurement errors are uncorrelated. 
