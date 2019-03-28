@@ -1,4 +1,4 @@
-The state estimation settings should be given as input arguments of the `leeloo` function in the m-file `state_estimation.m`. Here, we are given the main settings to run the module, and we draw your attention to the additional settings, where measurement values and sets can be changed.
+The state estimation settings should be given as input arguments of the function `runse`. Here, we are given the main settings to run the module, and we draw your attention to the additional settings, where measurement values and sets can be changed.
 
 The state estimation algorithms (`METHOD`) use the weighted least-squares estimation by default settings, but it is also possible to use the least absolute value estimation.
 
@@ -6,26 +6,26 @@ Although the syntax is given in a certain order, for methodological reasons, onl
 
 ### Examples:
 ```
-leeloo('data5_6', 'nonlinear', 'main');
-leeloo('data5_6', 'nonlinear', 'lav' 'main');
-leeloo('data5_6', 'nonlinear', 'warm', 'bad', [3 5], 'main', 'flow');
-leeloo('data5_6', 'pmu', 'bad', 'estimate');
-leeloo('data5_6', 'dc', 'estimate', 'save');
+runse('ieee14_20', 'nonlinear', 'warm', 'maxIter', 100, 'main');
+runse('ieee14_20', 'pmu', 'pmuOptimal', 'pmuUnique', 10^-12, 'save');
+runse('ieee14_20', 'dc', 'lav' 'main');
+runse('ieee14_20', 'dc', 'legDevice', [10 0 4 0], 'estimate');
+runse('ieee14_20', 'dc', 'legUnique', 10^-4, 'estimate');
 ```
 
 ### Syntax:
 ```
-leeloo(DATA, METHOD)
-leeloo(DATA, METHOD, START)
-leeloo(DATA, METHOD, START, BAD)
-leeloo(DATA, METHOD, START, BAD, DISPLAY, EXPORT) 
+runse(DATA, METHOD)
+runse(DATA, METHOD, START)
+runse(DATA, METHOD, START, ATTACH)
+runse(DATA, METHOD, START, ATTACH, DISPLAY, EXPORT) 
 ```
 ### Description:
 ```
-leeloo(DATA, METHOD) computes the state estimation problem
-leeloo(DATA, METHOD, START) initializes the Gauss-Newton method
-leeloo(DATA, METHOD, START, BAD) bad data processing
-leeloo(DATA, METHOD, START, BAD, DISPLAY, EXPORT) showing results and export models
+runse(DATA, METHOD) computes the state estimation problem
+runse(DATA, METHOD, START) initializes the Gauss-Newton method
+runse(DATA, METHOD, START, ATTACH) maximum number of iterations, bad data processing and least absolute value state estimation
+runse(DATA, METHOD, START, ATTACH, DISPLAY, EXPORT) showing results and export models
 ```
 
 ### Input Arguments:
