@@ -16,8 +16,8 @@ rungen(DATA, LIMIT, ATTACH, SET, VARIANCE)
 
 ### Description:
 ```
-leeloo(DATA, LIMITS, ATTACH, SET) defines measurement set, active and inactive measurements
-leeloo(DATA, LIMITS, ATTACH, SET, VARIANCE) defines measurement values
+leeloo(DATA, LIMIT, ATTACH, SET) defines measurement set, active and inactive measurements
+leeloo(DATA, LIMIT, ATTACH, SET, VARIANCE) defines measurement values
 ```
 
 ### Input Arguments:
