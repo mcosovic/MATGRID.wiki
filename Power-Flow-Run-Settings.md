@@ -1,24 +1,27 @@
-The power flow settings should be given as input arguments of the `leeloo` function in the m-file `power_flow.m`. Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear as the first input argument, and the order of other inputs is arbitrary, as well as their appearance. 
+The power flow settings should be given as input arguments of the function `runpf`. Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear as the first input argument, and the order of other inputs is arbitrary, as well as their appearance. 
 
 ###  Examples:
 ```
-leeloo('data5_6', 'ac', 'main');
-leeloo('data5_6', 'ac', 'reactive', 'main');
-leeloo('data5_6', 'dc', 'main', 'branch' 'save'); 
+runpf('ieee14_20', 'nr', 'main');
+runpf('ieee14_20', 'fdnr', 'main');
+runpf('ieee14_20', 'ac', 'reactive', 'main');
+runpf('ieee14_20', 'dc', 'main', 'branch' 'save'); 
 ```
 
 ### Syntax:
 ```
-leeloo(DATA, METHOD);
-leeloo(DATA, METHOD, LIMIT);
-leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT); 
+runpf(DATA, METHOD);
+runpf(DATA, METHOD, LIMIT);
+runpf(DATA, METHOD, LIMIT, ATTACH);
+runpf(DATA, METHOD, LIMIT, ATTACH, DISPLAY, EXPORT); 
 ```
 
 ### Description:
 ```
-leeloo(DATA, METHOD) computes power flow problem
-leeloo(DATA, METHOD, LIMIT) considering reactive power and voltage magnitude limits
-leeloo(DATA, METHOD, LIMIT, DISPLAY, EXPORT) showing results and export models
+runpf(DATA, METHOD) computes power flow problem
+runpf(DATA, METHOD, LIMIT) considering reactive power and voltage magnitude limits
+runpf(DATA, METHOD, LIMIT, ATTACH) considering the maximum number of iterations
+runpf(DATA, METHOD, LIMIT, ATTACH, DISPLAY, EXPORT) showing results and export models
 ```
 
 ### Input Arguments:
