@@ -39,7 +39,10 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'ac'`| AC power flow analysis 
+  |`'nr'`| AC power flow using Newton-Raphson algorithm
+  |`'gs'`| AC power flow using Gauss-Seidel algorithm
+  |`'dnr'`| AC power flow using decoupled Newton-Raphson algorithm
+  |`'fdnr'`| AC power flow using fast decoupled Newton-Raphson algorithm 
   |`'dc'`| DC power flow analysis
  
 <br>
