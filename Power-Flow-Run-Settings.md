@@ -56,6 +56,15 @@ METHOD
 
 <br>
 </br>
+ ATTACH
+
+  | Command | Description 
+  | --- | --- |
+  |`'maxIter'`| maximum number of iterations for the AC power flow analysis 
+
+
+<br>
+</br>
  DISPLAY
 
   | Command | Description 
