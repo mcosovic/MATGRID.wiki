@@ -31,13 +31,20 @@ DATA
 
 <br>
 </br>
- LIMITS
+ LIMIT
 
   | Command | Description 
   | --- | --- |
   |`'reactive'`| forces reactive power constraints
   |`'voltage'`| forces voltage magnitude constraints 
 
+<br>
+</br>
+ ATTACH
+
+  | Command | Description 
+  | --- | --- |
+  |`'maxIter',value`| `value = x`, maximum number of Newton-Raphson of iterations (x)
 
 <br>
 </br>
