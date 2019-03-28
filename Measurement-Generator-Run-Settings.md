@@ -4,8 +4,8 @@ Although the syntax is given in a certain order, for methodological reasons, onl
 
 ### Examples:
 ```
-rungen('data5_6', 'pmuOptimal', 'pmuUnique', 1e-12');
-rungen('data5_6', 'legDevice', [10 0 4 0], 'legUnique', 1e-4);
+rungen('ieee14_20', 'pmuOptimal', 'pmuUnique', 1e-12');
+rungen('ieee14_20', 'legDevice', [10 0 4 0], 'legUnique', 1e-4);
 ```
 
 ### Syntax:
