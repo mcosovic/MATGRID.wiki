@@ -53,10 +53,10 @@ START
 
   | Command | Description
   | --- | --- |
-  |`'warm'`| the initial point is defined as the one applied in AC power flow  
-  |`'exact'`| the initial point is defined from the exact values, if those exist
-  |`'flat',value`| `value = [x y]`, unique initial values for voltage angles (x) in degree and magnitudes (y) in per-units, default setting: `value = [0 1]` 
-  |`'random',value`| `value = [x y z v]`, random perturbation between the minimum (x) and maximum (z) values of voltage angles in degrees, and minimum (z) and maximum (v) values of voltage magnitudes in per-units, default setting: `value = [-0.5 0.5 0.95 1.05]` 
+  |`'warm'`| the Gauss-Newton initial point defined as the one applied in AC power flow  
+  |`'exact'`| the Gauss-Newton initial point defined from the exact values, if those exist
+  |`'flat',value`| `value = [x y]`, unique the Gauss-Newton initial point defined according voltage angles (x) in degree and magnitudes (y) in per-units, default setting: `value = [0 1]` 
+  |`'random',value`| `value = [x y z v]`, the Gauss-Newton initial point defined using random perturbation between the minimum (x) and maximum (z) values of voltage angles in degrees, and minimum (z) and maximum (v) values of voltage magnitudes in per-units, default setting: `value = [-0.5 0.5 0.95 1.05]` 
 
 <br>
 </br>
@@ -87,7 +87,7 @@ EXPORT
   | --- | --- |
   |`'save'`| save display data 
   |`'export'`| export the system model without slack bus (for linear state estimation problems, exports in data.extras)
-  |`'exportSlack'`| export the system model with slack bus (for linear state estimation problems, exports in data.extras) 
+  |`'exportSlack'`| export the system model with slack bus (for the DC state estimation, exports in data.extras) 
 
 ### Flowchart
 The state estimation flowchart depicts the algorithm process according to main and additional user settings.
