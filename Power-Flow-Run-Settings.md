@@ -31,7 +31,7 @@ DATA
 
   | Example| Description 
   | --- | --- |
-  |`'ieee30_41'`| first input argument in the `leeloo` function
+  |`'ieee30_41'`| first input argument in the `runpf` function
 
 <br>
 </br>
