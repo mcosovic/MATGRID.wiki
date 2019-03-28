@@ -4,7 +4,7 @@ The power flow settings should be given as input arguments of the function `runp
 ```
 runpf('ieee14_20', 'nr', 'main');
 runpf('ieee14_20', 'fdnr', 'main');
-runpf('ieee14_20', 'ac', 'reactive', 'main');
+runpf('ieee14_20', 'gs', 'reactive', 'main');
 runpf('ieee14_20', 'dc', 'main', 'branch' 'save'); 
 ```
 
