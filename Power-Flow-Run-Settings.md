@@ -60,7 +60,7 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'maxIter',value`| `value = x`, maximum number of iterations for the AC power flow analysis 
+  |`'maxIter',value`| `value = x`, maximum number of iterations (x) for the AC power flow analysis  
 
 
 <br>
