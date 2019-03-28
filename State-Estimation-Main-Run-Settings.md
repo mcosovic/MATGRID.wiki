@@ -66,7 +66,7 @@ START
   | --- | --- |
   |`'maxIter',value`|  `value = x`, maximum number of the Gauss-Newton iterations (x)
   |`'bad',value`| `value = x`, bad data processing according to the identification threshold (x), default setting: `value = 3`<br> <br>`value = [x y]`, bad data processing  according to the identification threshold (x), with the maximum number of passes (y) throughout the state estimation algorithm
-  |`'lav'`| maximum number of iterations for the AC power flow analysi
+  |`'lav'`| east absolute value state estimation
 
 <br>
 </br>
