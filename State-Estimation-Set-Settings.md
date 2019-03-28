@@ -4,10 +4,10 @@ Although the syntax is given in a certain order, for methodological reasons, onl
 
 ### Examples:
 ```
-runse('data5_6', 'nonlinear', 'legRedundancy', 4, 'main');
-runse('data5_6', 'nonlinear', 'warm', 'bad', 'pmuDevice', 4, 'legRedundancy', 4, 'main');
-runse('data5_6', 'pmu', 'bad', 'pmuOptimal', 'estimate');
-runse('data5_6', 'dc', 'legDevice', [10 0 4 0], 'estimate', 'save');
+runse('ieee14_20', 'nonlinear', 'legRedundancy', 4, 'main');
+runse('ieee14_20', 'nonlinear', 'warm', 'bad', 'pmuDevice', 4, 'legRedundancy', 4, 'main');
+runse('ieee14_20', 'pmu', 'bad', 'pmuOptimal', 'estimate');
+runse('ieee14_20', 'dc', 'legDevice', [10 0 4 0], 'estimate', 'save');
 ```
 
 ### Syntax:
