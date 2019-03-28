@@ -44,7 +44,7 @@ DATA
 
   | Command | Description 
   | --- | --- |
-  |`'maxIter',value`| `value = x`, maximum number of Newton-Raphson of iterations (x)
+  |`'maxIter',value`| `value = x`, maximum number of Newton-Raphson iterations (x)
 
 <br>
 </br>
