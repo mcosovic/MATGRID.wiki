@@ -4,20 +4,20 @@ Although the syntax is given in a certain order, for methodological reasons, onl
 
 ### Examples:
 ```
-leeloo('data5_6', 'pmuOptimal', 'pmuUnique', 1e-12');
-leeloo('data5_6', 'legDevice', [10 0 4 0], 'legUnique', 1e-4);
+rungen('data5_6', 'pmuOptimal', 'pmuUnique', 1e-12');
+rungen('data5_6', 'legDevice', [10 0 4 0], 'legUnique', 1e-4);
 ```
 
 ### Syntax:
 ```
-leeloo(DATA, LIMITS, SET)
-leeloo(DATA, LIMITS, SET, VARIANCE)
+rungen(DATA, LIMITS, ATTACH, SET)
+rungen(DATA, LIMITS, ATTACH, SET, VARIANCE)
 ```
 
 ### Description:
 ```
-leeloo(DATA, LIMITS, SET) defines measurement set, active and inactive measurements
-leeloo(DATA, LIMITS, SET, VARIANCE) defines measurement values
+leeloo(DATA, LIMITS, ATTACH, SET) defines measurement set, active and inactive measurements
+leeloo(DATA, LIMITS, ATTACH, SET, VARIANCE) defines measurement values
 ```
 
 ### Input Arguments:
