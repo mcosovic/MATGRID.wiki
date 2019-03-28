@@ -1,5 +1,5 @@
 # My menu
-* [PowerMarieEdu][home]
+* [MATGRID][home]
 * [Power Flow][PowerFlow]
   * [Input Data][PowerFlowInputs] 
   * [Run Settings][PowerFlowOptions]
@@ -13,7 +13,7 @@
   * [Run Settings][StateGeneratorOptions]
 
 
-[home]: https://github.com/mcosovic/PowerMarieEdu/wiki/PowerMarieEdu
+[home]: https://github.com/mcosovic/MATGRID/wiki/MATGRID
 [PowerFlow]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow
 [PowerFlowInputs]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow-Input-Data
 [PowerFlowOptions]: https://github.com/mcosovic/PowerMarieEdu/wiki/Power-Flow-Run-Settings
