@@ -4,20 +4,20 @@ Although the syntax is given in a certain order, for methodological reasons, onl
 
 ### Examples:
 ```
-leeloo('data5_6', 'nonlinear', 'legRedundancy', 4, 'main');
-leeloo('data5_6', 'nonlinear', 'warm', 'bad', 'pmuDevice', 4, 'legRedundancy', 4, 'main');
-leeloo('data5_6', 'pmu', 'bad', 'pmuOptimal', 'estimate');
-leeloo('data5_6', 'dc', 'legDevice', [10 0 4 0], 'estimate', 'save');
+runse('data5_6', 'nonlinear', 'legRedundancy', 4, 'main');
+runse('data5_6', 'nonlinear', 'warm', 'bad', 'pmuDevice', 4, 'legRedundancy', 4, 'main');
+runse('data5_6', 'pmu', 'bad', 'pmuOptimal', 'estimate');
+runse('data5_6', 'dc', 'legDevice', [10 0 4 0], 'estimate', 'save');
 ```
 
 ### Syntax:
 ```
-leeloo(..., SET) 
+runse(..., SET) 
 ```
 
 ### Description:
 ```
-leeloo(..., SET) defines measurement set, active and inactive measurements
+runse(..., SET) defines measurement set, active and inactive measurements
 ```
 
 ### Input Arguments:
