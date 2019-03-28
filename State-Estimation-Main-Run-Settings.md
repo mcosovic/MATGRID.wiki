@@ -43,10 +43,9 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'nonlinear'`| non-linear state estimation 
-  |`'pmu'`| linear state estimation only with PMUs
-  |`'dc'`| DC state estimation 
-  |`METHOD,'lav'`| nonlinear, DC, or PMU least absolute value state estimation 
+  |`'nonlinear'`| non-linear state estimation based on the weighted least-squares 
+  |`'pmu'`| linear weighted least-squares state estimation only with PMUs
+  |`'dc'`| linear weighted least-squares DC state estimation 
 
 <br>
 </br>
