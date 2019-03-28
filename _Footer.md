@@ -1,1 +1,1 @@
-PowerMarieEdu is licensed under the terms of the MIT License.
+MATGRID is licensed under the terms of the MIT License.
