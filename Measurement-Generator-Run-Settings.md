@@ -1,4 +1,4 @@
-The module uses the AC power flow analysis to generate measurement values. Standalone measurement generator receives inputs for measurement variances, and inputs for measurement sets, to produce measurement data. The settings should be given as input arguments of the `leeloo` function in the m-file `generator.m`.
+The module uses the AC power flow analysis to generate measurement values. Standalone measurement generator receives inputs for measurement variances, and inputs for measurement sets, to produce measurement data. The settings should be given as input arguments of the function `rungen`.
 
 Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear as the first input argument, and the order of other inputs is arbitrary, as well as their appearance. 
 
@@ -10,8 +10,8 @@ rungen('data5_6', 'legDevice', [10 0 4 0], 'legUnique', 1e-4);
 
 ### Syntax:
 ```
-rungen(DATA, LIMITS, ATTACH, SET)
-rungen(DATA, LIMITS, ATTACH, SET, VARIANCE)
+rungen(DATA, LIMIT, ATTACH, SET)
+rungen(DATA, LIMIT, ATTACH, SET, VARIANCE)
 ```
 
 ### Description:
