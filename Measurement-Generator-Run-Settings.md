@@ -27,7 +27,7 @@ DATA
 
   | Example| Description 
   | --- | --- |
-  |`'ieee30_41'`| first input argument in the `leeloo` function
+  |`'ieee30_41'`| first input argument in the `rungen` function
 
 <br>
 </br>
@@ -44,7 +44,7 @@ DATA
 
   | Command | Description 
   | --- | --- |
-  |`'maxIter',value`| `value = x`, maximum number of Newton-Raphson iterations (x)
+  |`'maxIter',value`| `value = x`, maximum number of the Newton-Raphson iterations (x)
 
 <br>
 </br>
