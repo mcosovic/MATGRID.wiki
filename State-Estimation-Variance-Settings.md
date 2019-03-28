@@ -4,10 +4,10 @@ Although the syntax is given in a certain order, for methodological reasons, onl
 
 ### Examples:
 ```
-leeloo('data5_6', 'nonlinear', 'legRedundancy', 4, 'legUnique', 1e-4, 'main');
-leeloo('data5_6', 'nonlinear', 'warm', 'bad', 'legRedundancy', 'legRandom', 'main');
-leeloo('data5_6', 'pmu', 'bad', 'pmuOptimal', 'pmuType', 'estimate');
-leeloo('data5_6', 'dc', 'legDevice', [10 0 4 0], 'legUnique', 'estimate', 'save');
+runse('ieee14_20', 'nonlinear', 'legRedundancy', 4, 'legUnique', 1e-4, 'main');
+runse('ieee14_20', 'nonlinear', 'warm', 'bad', 'legRedundancy', 'legRandom', 'main');
+runse('ieee14_20', 'pmu', 'bad', 'pmuOptimal', 'pmuType', 'estimate');
+runse('ieee14_20', 'dc', 'legDevice', [10 0 4 0], 'legUnique', 'estimate', 'save');
 ```
 
 ### Syntax:
