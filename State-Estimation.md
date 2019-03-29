@@ -6,7 +6,7 @@ The non-linear state estimation is implemented using the following features:
  - phasor measurements are given in the polar coordinate system,
  - measurement errors are uncorrelated. 
 
-The linear state estimation only with PMUs is implemented using the following features:
+The linear state estimation with PMUs only is implemented using the following features:
  - the state vector is given in the rectangular coordinate system,
  - phasor measurements are transformed from polar to rectangular coordinates,
  - the covariance matrix is transformed from polar to rectangular coordinates.
