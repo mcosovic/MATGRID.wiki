@@ -1,11 +1,11 @@
-MATGRID is the simulation tool for researchers and educators that is easy-to-use MATLAB package, with source code released under MIT License, inspired by Matpower. It allows a variety of display and manipulation options.
+MATGRID is an easy-to-use simulation tool for researchers and educators provided as a MATLAB package. MATGRID source code is released under MIT License. MATGRID is inspired by Matpower and allows a variety of display and manipulation options.
 
 The software package, inter alia, includes:
  - AC power flow analysis,
  - DC power flow analysis,
  - non-linear state estimation,
  - linear DC state estimation,
- - linear state estimation only with PMUs,
+ - linear state estimation with PMUs only,
  - least absolute value state estimation, 
  - optimal PMU placement,
  - bad data processing.
