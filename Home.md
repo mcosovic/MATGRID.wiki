@@ -1,1 +1,1 @@
-Welcome to the PowerMarieEdu wiki!
+Welcome to the MATGRID wiki!
