@@ -35,8 +35,8 @@ DATA
 
   | Command | Description 
   | --- | --- |
-  |`'reactive'`| forces reactive power constraints
-  |`'voltage'`| forces voltage magnitude constraints 
+  |`'reactive'`| enforces reactive power constraints
+  |`'voltage'`| enforces voltage magnitude constraints 
 
 <br>
 </br>
@@ -52,10 +52,10 @@ SET
 
   | Command | Description 
   | --- | --- 
-  |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable only by phasor measurements [1]   
-  |`'pmuRedundancy',value`| `value = x`, randomize phasor measurements according to redundancy (x), default setting: `maximum value of legacy redundancy`
+  |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable by phasor measurements only [1]   
+  |`'pmuRedundancy',value`| `value = x`, random selection of phasor measurements according to redundancy (x), default setting: `maximum value of legacy redundancy`
   |`'pmuDevice',value`| `value = x`, enables phasor measurements according to number of measurement devices (x) placed on buses, default setting: `all PMUs are active`
-  |`'legRedundancy',value`| `value = x`, randomize legacy measurements according to redundancy (x), default setting: `maximum value of phasor redundancy`
+  |`'legRedundancy',value`| `value = x`, random selection of legacy measurements according to redundancy (x), default setting: `maximum value of phasor redundancy`
   |`'legDevice',value`| `value = [x y z v]`, enables legacy measurements according to device subsets [power flow], [current magnitude], [power injection], [voltage magnitude], default setting: `all legacy devices are active`
 
 <br>
