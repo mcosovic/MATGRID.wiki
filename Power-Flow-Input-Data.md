@@ -1,6 +1,6 @@
-The input data are located in the **data** directory, as the mat-file with the struct variable `data`. The power system data is given in the variable `data.system`, with variables bus, generator, line, inTransformer, shiftTransformer, and baseMVA.  
+The input data is located in the **data** directory as the mat-file with the struct variable `data`. The power system data is provided as the variable `data.system`, with variables bus, generator, line, inTransformer, shiftTransformer, and baseMVA.  
 
-The minimum amount of information with each instance of the data structure to run the module requires bus and one of the variables line, inTransformer, and shiftTransformer. 
+The minimum amount of information within an instance of the data structure required to run the module requires a bus, one of the variables line, inTransformer, and shiftTransformer. 
 
 First, the system base power is defined in (MVA) using `data.system.baseMVA`, and in the following, we describe the structure of other variables involved in `data.system`. 
 
@@ -69,7 +69,7 @@ In-phase transformer data are located in `data.system.inTransformer` with the st
 <br>
 </br>
 
-Phase-shifting transformer data are  located in `data.system.shiftTransformer` with the structure:
+Phase-shifting transformer data are located in `data.system.shiftTransformer` with the structure:
 
 | Column | Description | Unit
 | --- | --- | --- |
