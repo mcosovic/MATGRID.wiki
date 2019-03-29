@@ -1,4 +1,4 @@
-The state estimation settings should be given as input arguments of the function `runse`. Here, we are given the main settings to run the module, and we draw your attention to the additional settings, where measurement values and sets can be changed.
+The state estimation settings should be provided as input arguments of the function `runse`. Here, we provide the main settings to run the module, however, we draw your attention to the additional settings where measurement values and sets can be changed.
 
 The state estimation algorithms (`METHOD`) use the weighted least-squares estimation by default settings, but it is also possible to use the least absolute value estimation.
 
@@ -55,7 +55,7 @@ START
   | --- | --- |
   |`'warm'`| the Gauss-Newton initial point defined as the one applied in AC power flow  
   |`'exact'`| the Gauss-Newton initial point defined from the exact values, if those exist
-  |`'flat',value`| `value = [x y]`, unique the Gauss-Newton initial point defined according voltage angles (x) in degree and magnitudes (y) in per-units, default setting: `value = [0 1]` 
+  |`'flat',value`| `value = [x y]`, the Gauss-Newton initial point defined according voltage angles (x) in degrees and magnitudes (y) in per-units, default setting: `value = [0 1]` 
   |`'random',value`| `value = [x y z v]`, the Gauss-Newton initial point defined using random perturbation between the minimum (x) and maximum (z) values of voltage angles in degrees, and minimum (z) and maximum (v) values of voltage magnitudes in per-units, default setting: `value = [-0.5 0.5 0.95 1.05]` 
 
 <br>
@@ -64,7 +64,7 @@ START
 
   | Command | Description 
   | --- | --- |
-  |`'maxIter',value`|  `value = x`, maximum number of the Gauss-Newton iterations (x)
+  |`'maxIter',value`|  `value = x`, the maximum number of Gauss-Newton iterations (x)
   |`'bad',value`| `value = x`, bad data processing according to the identification threshold (x), default setting: `value = 3`<br> <br>`value = [x y]`, bad data processing  according to the identification threshold (x), with the maximum number of passes (y) throughout the state estimation algorithm
   |`'lav'`| least absolute value state estimation
 
