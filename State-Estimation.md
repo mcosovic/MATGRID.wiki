@@ -1,4 +1,4 @@
-The module runs the non-linear and DC state estimation, as well as the linear state estimation only with PMUs. The state estimation algorithms use the weighted least-squares estimation by default settings, but it is also possible to use the least absolute value estimation [1, Sec. 6.5].  
+The module runs the non-linear and DC state estimation, as well as the linear state estimation with PMUs only. The state estimation algorithms use the weighted least-squares estimation by default settings, but it is also possible to use the least absolute value estimation [1, Sec. 6.5].  
 
 The non-linear state estimation is implemented using the following features:
  - solving by the Gauss-Newton method,
