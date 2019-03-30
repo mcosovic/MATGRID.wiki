@@ -31,4 +31,5 @@ SET
   |`'pmuRedundancy',value`| random selection of angles and magnitudes measured by PMUs according to redundancy x <br> `value = x, default setting: maximum redundancy`
   |`'pmuDevice',value`| random selection of PMUs x placed on buses, where measurement set contains voltage and current phasor measurements associated with corresponding PMU <br> `value = x, default setting: all PMUs are active`
   |`'legRedundancy',value`| random selection of legacy measurements according to redundancy x <br> `value = x, default setting: maximum redundancy`
-  |`'legDevice',value`| enables legacy measurements according to device subsets [power flow], [current magnitude], [power injection], [voltage magnitude] <br> `value = [x y z v], default setting: all devices are active`
+  |`'legDevice',value`| random selection of legacy devices placed on branches or buses, where measurement set contains 
+ [power flow], [current magnitude], [power injection] and [voltage magnitude] measurements  <br> `value = [x y z v], default setting: all devices are active`
