@@ -64,8 +64,8 @@ START
 
   | Command | Description 
   | --- | --- |
-  |`'maxIter',value`| the Gauss-Newton maximum number of iterations `x` <br> `value = x`
-  |`'bad',value`| bad data processing according to the identification threshold `x` <br>`value = x`, default setting: `value = 3`<br> <br> bad data processing  according to the identification threshold `x`, with the maximum number of passes `y` throughout the state estimation algorithm <br> `value = [x y]`
+  |`'maxIter',value`| the Gauss-Newton maximum number of iterations [x] <br> `value = x`
+  |`'bad',value`| bad data processing according to the identification threshold [x] <br> `value = x, default setting: 3`<br> <br> bad data processing  according to the identification threshold [x`, with the maximum number of passes [y] throughout the state estimation algorithm <br> `value = [x y]`
   |`'lav'`| least absolute value state estimation
 
 <br>
