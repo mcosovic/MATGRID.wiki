@@ -41,7 +41,7 @@ DATA
 
   | Example| Description 
   | --- | --- |
-  |`'ieee30_41'`| loads the power system and measurement data (first input argument in the `runse` function) 
+  |`'ieee30_41'`| loads the power system and measurement data <br> (first input argument in the `runse` function) 
 
 <br>
 </br>
@@ -92,8 +92,8 @@ EXPORT
   | Command | Description 
   | --- | --- |
   |`'save'`| saves data display 
-  |`'export'`| exports the system model without slack bus (for linear state estimation problems, see data.extras)
-  |`'exportSlack'`| exports the system model with slack bus (for the DC state estimation, see data.extras) 
+  |`'export'`| exports the system model without slack bus <br> (for linear state estimation problems, see data.extras)
+  |`'exportSlack'`| exports the system model with slack bus <br> (for the DC state estimation, see data.extras) 
 
 ### Flowchart
 The state estimation flowchart depicts the algorithm process according to main and additional user settings.
