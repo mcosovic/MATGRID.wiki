@@ -28,7 +28,7 @@ SET
   | Command | Description 
   | --- | --- 
   |`'pmuOptimal'`| deploys phasor measurements according to optimal PMU location, where the entire system is completely observable only by phasor measurements   
-  |`'pmuRedundancy',value`| random selection of angles and magnitudes measured by PMUs according to redundancy x <br> `value = x, default setting: maximum redundancy`
+  |`'pmuRedundancy',value`| deploys random angles and magnitudes measured by PMUs according to redundancy x <br> `value = x, default setting: maximum redundancy`
   |`'pmuDevice',value`| random selection of PMUs x placed on buses, where measurement set contains voltage and current phasor measurements associated with corresponding PMU <br> `value = x, default setting: all PMUs are active`
   |`'legRedundancy',value`| random selection of legacy measurements according to redundancy x <br> `value = x, default setting: maximum redundancy`
   |`'legDevice',value`| random selection of legacy devices placed on branches or buses, where measurement set contains power flow x, current magnitude y, power injection z and voltage magnitude v measurements  <br> `value = [x y z v], default setting: all devices are active`
