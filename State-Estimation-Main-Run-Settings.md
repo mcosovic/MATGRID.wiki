@@ -24,7 +24,7 @@ runse(DATA, METHOD, START, ATTACH, DISPLAY, EXPORT)
 ```
 runse(DATA, METHOD) computes the state estimation problem
 runse(DATA, METHOD, START) initializes the Gauss-Newton method
-runse(DATA, METHOD, START, ATTACH) sets maximum number of iterations, bad data processing and least absolute value state estimation
+runse(DATA, METHOD, START, ATTACH) sets the maximum number of iterations, bad data processing and least absolute value state estimation
 runse(DATA, METHOD, START, ATTACH, DISPLAY, EXPORT) shows results and exports models
 ```
 
