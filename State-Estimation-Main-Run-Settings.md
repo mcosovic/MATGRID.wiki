@@ -4,15 +4,6 @@ The state estimation algorithms (`METHOD`) use the weighted least-squares estima
 
 Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear as the first input argument, and the order of other inputs is arbitrary, as well as their appearance. 
 
-### Examples:
-```
-runse('ieee14_20', 'nonlinear', 'warm', 'maxIter', 100, 'main');
-runse('ieee14_20', 'pmu', 'pmuOptimal', 'pmuUnique', 10^-12, 'save');
-runse('ieee14_20', 'dc', 'lav' 'main');
-runse('ieee14_20', 'dc', 'legDevice', [10 0 4 0], 'estimate');
-runse('ieee14_20', 'dc', 'legUnique', 10^-4, 'estimate');
-```
-
 ### Syntax:
 ```
 runse(DATA, METHOD)
@@ -28,6 +19,21 @@ runse(DATA, METHOD, START, ATTACH) sets the maximum number of iterations, bad da
 runse(DATA, METHOD, START, ATTACH, DISPLAY, EXPORT) shows results and exports models
 ```
 
+### Output:
+```
+[result, data] = runpf(...) returns results of the state estimation and DATA input
+```
+
+
+### Examples:
+```
+runse('ieee14_20', 'nonlinear', 'warm', 'maxIter', 100, 'main');
+runse('ieee14_20', 'pmu', 'pmuOptimal', 'pmuUnique', 10^-12, 'save');
+runse('ieee14_20', 'dc', 'lav' 'main');
+runse('ieee14_20', 'dc', 'legDevice', [10 0 4 0], 'estimate');
+runse('ieee14_20', 'dc', 'legUnique', 10^-4, 'estimate');
+```
+
 ### Input Arguments:
 
 </br>
@@ -35,7 +41,7 @@ DATA
 
   | Example| Description 
   | --- | --- |
-  |`'ieee30_41'`| first input argument in the `runse` function
+  |`'ieee30_41'`| loads the power system and measurement data (first input argument in the `runse` function) 
 
 <br>
 </br>
@@ -43,9 +49,9 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'nonlinear'`| non-linear state estimation based on the weighted least-squares 
-  |`'pmu'`| linear weighted least-squares state estimation only with PMUs
-  |`'dc'`| linear weighted least-squares DC state estimation 
+  |`'nonlinear'`| runs the non-linear state estimation based on the weighted least-squares 
+  |`'pmu'`| runs the linear weighted least-squares state estimation only with PMUs
+  |`'dc'`| runs the linear weighted least-squares DC state estimation 
 
 <br>
 </br>
@@ -53,10 +59,10 @@ START
 
   | Command | Description
   | --- | --- |
-  |`'warm'`| the Gauss-Newton initial point defined as the one applied in AC power flow  
-  |`'exact'`| the Gauss-Newton initial point defined from the exact values, if those exist
-  |`'flat',value`| the Gauss-Newton initial point defined according voltage angles in degrees [x] and magnitudes in per-units [y] <br> `value = [x y], default setting: [0 1]` 
-  |`'random',value`|  the Gauss-Newton initial point defined using random perturbation between the minimum [x] and maximum [y] values of voltage angles in degrees, and minimum [z] and maximum [v] values of voltage magnitudes in per-units <br> `value = [x y z v], default setting: [-0.5 0.5 0.95 1.05]`
+  |`'warm'`| sets the Gauss-Newton initial point as the one applied in the AC power flow  
+  |`'exact'`| sets the Gauss-Newton initial point according to the exact values, if those exist
+  |`'flat',value`| sets the Gauss-Newton initial point according to the voltage angles in degrees x and magnitudes in per-units y <br> `value = [x y], default setting: [0 1]` 
+  |`'random',value`| sets the Gauss-Newton initial point using random perturbation between the minimum x and maximum y values of voltage angles in degrees, and minimum z and maximum v values of voltage magnitudes in per-units <br> `value = [x y z v], default setting: [-0.5 0.5 0.95 1.05]`
 
 <br>
 </br>
@@ -64,9 +70,9 @@ START
 
   | Command | Description 
   | --- | --- |
-  |`'maxIter',value`| the Gauss-Newton maximum number of iterations [x] <br> `value = x, default setting: 500`
-  |`'lav'`| least absolute value state estimation
-  |`'bad',value`| bad data processing according to the identification threshold [x] <br> `value = x, default setting: 3` <br> <br> bad data processing  according to the identification threshold [x], with the maximum number of passes [y] throughout the state estimation algorithm <br> `value = [x y]`
+  |`'maxIter',value`| specifies the maximum number of iterations x for the Gauss-Newton algorithm <br> `value = x, default setting: 500`
+  |`'lav'`| runs the non-linear or linear state estimatiom based on the least absolute values 
+  |`'bad',value`| runs the bad data processing using the identification threshold x <br> `value = x, default setting: 3` <br> <br> runs bad data processing using the identification threshold x, with the maximum number of passes y throughout the state estimation algorithm <br> `value = [x y]`
 
 <br>
 </br>
@@ -74,10 +80,10 @@ DISPLAY
 
   | Command | Description 
   | --- | --- |
-  |`'main'`| bus data display 
-  |`'flow'`| power flow data display
-  |`'estimate'`| estimation data display 
-  |`'error'`| evaluation data display
+  |`'main'`| shows bus data display 
+  |`'flow'`| shows power flow data display
+  |`'estimate'`| shows estimation data display 
+  |`'error'`| shows evaluation data display
 
 <br>
 </br>
@@ -85,9 +91,9 @@ EXPORT
 
   | Command | Description 
   | --- | --- |
-  |`'save'`| save display data 
-  |`'export'`| export the system model without slack bus (for linear state estimation problems, exports in data.extras)
-  |`'exportSlack'`| export the system model with slack bus (for the DC state estimation, exports in data.extras) 
+  |`'save'`| saves data display 
+  |`'export'`| exports the system model without slack bus (for linear state estimation problems, see data.extras)
+  |`'exportSlack'`| exports the system model with slack bus (for the DC state estimation, see data.extras) 
 
 ### Flowchart
 The state estimation flowchart depicts the algorithm process according to main and additional user settings.
