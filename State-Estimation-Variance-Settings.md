@@ -27,7 +27,7 @@ VARIANCE
   | Command | Description 
   | --- | --- 
   |`'pmuUnique',value`| applies fixed-value variance x over all phasor measurements, <br> `value = x,  default setting: 1e-12`
-  |`'pmuRandom',value`| `value = [x y]`, selects variances uniformly at random within limits (x) and (y) applied over all phasor measurements, default setting: `value = [1e-12 1e-10]`
+  |`'pmuRandom',value`| selects variances uniformly at random within limits x and y applied over all phasor measurements <br> `value = [x y],  default setting: [1e-12 1e-10]`
   |`'pmuType',value`| `value = [x y z v]`, predefines variances over a given subset of measurements from PMUs [current magnitude], [current angle], [voltage magnitude], [voltage angle], default setting: `value = [1e-10 1e-12 1e-10 1e-12]`  
   |`'legUnique',value`| `value = x`, applies fixed-value variance (x) over all legacy measurements, default setting: `value = 1e-8`
  |`'legRandom',value`| `value = [x y]`, selects variances uniformly at random within limits (x) and (y) applied over all legacy measurements, default setting: `value = [1e-9 1e-8]`
