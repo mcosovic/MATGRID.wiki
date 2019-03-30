@@ -1,13 +1,5 @@
 The power flow settings should be given as input arguments of the function `runpf`. Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear as the first input argument, and the order of other inputs is arbitrary, as well as their appearance.
 
-###  Examples:
-```
-runpf('ieee14_20', 'nr', 'main');
-runpf('ieee14_20', 'fdnr', 'main');
-runpf('ieee14_20', 'gs', 'reactive', 'main');
-runpf('ieee14_20', 'dc', 'main', 'branch' 'save'); 
-```
-
 ### Syntax:
 ```
 runpf(DATA, METHOD);
@@ -27,6 +19,14 @@ runpf(DATA, METHOD, LIMIT, ATTACH, DISPLAY, EXPORT) shows results and exports mo
 ### Output:
 ```
 [data, result] = runpf(...) returns DATA input and results of the power flow analysis
+```
+
+###  Examples:
+```
+runpf('ieee14_20', 'nr', 'main');
+[data, result] = runpf('ieee14_20', 'fdnr', 'main');
+[~, result] = runpf('ieee14_20', 'gs', 'reactive', 'main');
+runpf('ieee14_20', 'dc', 'main', 'branch' 'save'); 
 ```
 
 ### Input Arguments:
