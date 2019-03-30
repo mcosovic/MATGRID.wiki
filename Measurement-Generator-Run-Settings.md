@@ -10,8 +10,8 @@ rungen(DATA, LIMIT, ATTACH, SET, VARIANCE)
 
 ### Description:
 ```
-rungen(DATA, LIMIT, ATTACH, SET) defines measurement set, active and inactive measurements
-rungen(DATA, LIMIT, ATTACH, SET, VARIANCE) defines measurement values
+rungen(DATA, LIMIT, ATTACH, SET) defines the measurement set (active and inactive measurements)
+rungen(DATA, LIMIT, ATTACH, SET, VARIANCE) defines measurement values according to a given predefined variances
 ```
 
 ### Output:
