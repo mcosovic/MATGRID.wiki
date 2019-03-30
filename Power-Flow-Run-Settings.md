@@ -65,7 +65,7 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'maxIter',value`| specifies the maximum number of iterations x for the AC power flow analysis <br>  `value = x, default setting: 500`
+  |`'maxIter',value`| specifies the maximum number of iterations x for the AC power flow <br>  `value = x, default setting: 500`
 
 
 <br>
