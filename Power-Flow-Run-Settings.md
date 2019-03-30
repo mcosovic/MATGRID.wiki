@@ -60,7 +60,7 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'maxIter',value`| AC power flow maximum number of iterations `x` <br>  `value = x, default setting: 400 (nr), 1500 (gs, dnr, fdnr)`
+  |`'maxIter',value`| AC power flow maximum number of iterations `x` <br>  `value = x, default setting: 500`
 
 
 <br>
