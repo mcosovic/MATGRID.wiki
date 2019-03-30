@@ -24,6 +24,11 @@ runpf(DATA, METHOD, LIMIT, ATTACH) sets the maximum number of iterations
 runpf(DATA, METHOD, LIMIT, ATTACH, DISPLAY, EXPORT) shows results and exports models
 ```
 
+### Output:
+```
+[data, result] = runpf(...) returns DATA input and results of the power flow analysis
+```
+
 ### Input Arguments:
 
 </br>
