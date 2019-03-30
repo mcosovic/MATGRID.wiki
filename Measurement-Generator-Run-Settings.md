@@ -2,12 +2,6 @@ The module uses the AC power flow analysis to generate measurement values. Stand
 
 Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear as the first input argument, and the order of other inputs is arbitrary, as well as their appearance. 
 
-### Examples:
-```
-rungen('ieee14_20', 'pmuOptimal', 'pmuUnique', 1e-12');
-rungen('ieee14_20', 'legDevice', [10 0 4 0], 'legUnique', 1e-4);
-```
-
 ### Syntax:
 ```
 rungen(DATA, LIMIT, ATTACH, SET)
@@ -18,6 +12,17 @@ rungen(DATA, LIMIT, ATTACH, SET, VARIANCE)
 ```
 leeloo(DATA, LIMIT, ATTACH, SET) defines measurement set, active and inactive measurements
 leeloo(DATA, LIMIT, ATTACH, SET, VARIANCE) defines measurement values
+```
+
+### Output:
+```
+[data] = runpf(...) returns the power system and measurement data
+```
+
+### Examples:
+```
+rungen('ieee14_20', 'pmuOptimal', 'pmuUnique', 1e-12');
+rungen('ieee14_20', 'legDevice', [10 0 4 0], 'legUnique', 1e-4);
 ```
 
 ### Input Arguments:
