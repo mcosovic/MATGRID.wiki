@@ -39,11 +39,11 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'nr'`| AC power flow analysis using Newton-Raphson algorithm
-  |`'gs'`| AC power flow analysis using Gauss-Seidel algorithm
-  |`'dnr'`| AC power flow analysis using decoupled Newton-Raphson algorithm
-  |`'fdnr'`| AC power flow analysis using fast decoupled Newton-Raphson algorithm 
-  |`'dc'`| DC power flow analysis
+  |`'nr'`| runs the AC power flow analysis using Newton-Raphson algorithm
+  |`'gs'`| runs the AC power flow analysis using Gauss-Seidel algorithm
+  |`'dnr'`| runs the AC power flow analysis using decoupled Newton-Raphson algorithm
+  |`'fdnr'`| runs the AC power flow analysis using fast decoupled Newton-Raphson algorithm 
+  |`'dc'`| runs the DC power flow analysis
  
 <br>
 </br>
@@ -60,7 +60,7 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'maxIter',value`| AC power flow maximum number of iterations `x` <br>  `value = x, default setting: 500`
+  |`'maxIter',value`| specifies the maximum number of iterations x for the AC power flow analysis <br>  `value = x, default setting: 500`
 
 
 <br>
@@ -69,8 +69,8 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'main'`| main bus data display
-  |`'flow'`| power flow data display
+  |`'main'`| shows main bus data display
+  |`'flow'`| shows power flow data display
 
 <br>
 </br>
@@ -78,7 +78,7 @@ METHOD
 
   | Command | Description 
   | --- | --- |
-  |`'save'`| save data display
+  |`'save'`| saves data display
 
 
 ### Flowchart
