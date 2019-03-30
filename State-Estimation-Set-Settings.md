@@ -27,8 +27,8 @@ SET
 
   | Command | Description 
   | --- | --- 
-  |`'pmuOptimal'`| deploys phasor measurements according to the optimal PMU location, where the entire system is completely observable only by phasor measurements   
-  |`'pmuRedundancy',value`| deploys random angle and magnitude measurements measured by PMUs according to corresponding redundancy x <br> `value = x, default setting: maximum redundancy`
-  |`'pmuDevice',value`| deploys phasor measurements according to random selection of PMUs x placed on buses, where measurement set contains voltage and current phasor measurements associated with corresponding PMU <br> `value = x, default setting: all PMUs are active`
-  |`'legRedundancy',value`| random selection of legacy measurements according to redundancy x <br> `value = x, default setting: maximum redundancy`
-  |`'legDevice',value`| random selection of legacy devices placed on branches or buses, where measurement set contains power flow x, current magnitude y, power injection z and voltage magnitude v measurements  <br> `value = [x y z v], default setting: all devices are active`
+  |`'pmuOptimal'`| deploys phasor measurements according to the optimal PMU location, where the system is completely observable only by phasor measurements   
+  |`'pmuRedundancy',value`| deploys random angle and magnitude measurements measured by PMUs according to the corresponding redundancy x <br> `value = x, default setting: maximum redundancy`
+  |`'pmuDevice',value`| deploys phasor measurements according to the random selection of PMUs x placed on buses, where measurement set contains voltage and current phasor measurements associated with the corresponding PMU <br> `value = x, default setting: all PMUs are active`
+  |`'legRedundancy',value`| deploys random selection of legacy measurements according the corresponding redundancy x <br> `value = x, default setting: maximum redundancy`
+  |`'legDevice',value`| deploys legacy measurements according to the random selection of legacy devices placed on branches or buses, where measurement set contains power flow x, current magnitude y, power injection z and voltage magnitude v measurements  <br> `value = [x y z v], default setting: all devices are active`
