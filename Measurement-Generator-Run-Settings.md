@@ -32,7 +32,7 @@ DATA
 
   | Example| Description 
   | --- | --- |
-  |`'ieee30_41'`| first input argument in the `rungen` function
+  |`'ieee30_41'`| loads the power system data <br> (first input argument in the `rungen` function) 
 
 <br>
 </br>
@@ -40,8 +40,8 @@ DATA
 
   | Command | Description 
   | --- | --- |
-  |`'reactive'`| enforces reactive power constraints
-  |`'voltage'`| enforces voltage magnitude constraints 
+  |`'reactive'`| forces reactive power constraints
+  |`'voltage'`| forces voltage magnitude constraints 
 
 <br>
 </br>
