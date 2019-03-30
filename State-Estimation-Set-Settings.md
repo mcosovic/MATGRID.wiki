@@ -2,14 +2,6 @@ The set settings represent an additional option of the state estimation module. 
 
 Although the syntax is given in a certain order, for methodological reasons, only ``DATA`` must appear as the first input argument, and the order of other inputs is arbitrary, as well as their appearance. 
 
-### Examples:
-```
-runse('ieee14_20', 'nonlinear', 'legRedundancy', 4, 'main');
-runse('ieee14_20', 'nonlinear', 'warm', 'bad', 'pmuDevice', 4, 'legRedundancy', 4, 'main');
-runse('ieee14_20', 'pmu', 'bad', 'pmuOptimal', 'estimate');
-runse('ieee14_20', 'dc', 'legDevice', [10 0 4 0], 'estimate', 'save');
-```
-
 ### Syntax:
 ```
 runse(..., SET) 
@@ -17,7 +9,15 @@ runse(..., SET)
 
 ### Description:
 ```
-runse(..., SET) defines the measurement set, active and inactive measurements
+runse(..., SET) defines the measurement set (active and inactive measurements)
+```
+
+### Examples:
+```
+runse('ieee14_20', 'nonlinear', 'warm', 'legRedundancy', 4, 'main');
+runse('ieee14_20', 'nonlinear', 'bad', 'pmuDevice', 4, 'legRedundancy', 4, 'main');
+runse('ieee14_20', 'pmu', 'bad', 'pmuOptimal', 'estimate');
+runse('ieee14_20', 'dc', 'legDevice', [10 0 4 0], 'estimate', 'save');
 ```
 
 ### Input Arguments:
