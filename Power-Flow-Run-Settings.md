@@ -18,7 +18,7 @@ runpf(DATA, METHOD, LIMIT, ATTACH, DISPLAY, EXPORT) shows results and exports mo
 
 ### Output:
 ```
-[data, result] = runpf(...) returns DATA input and results of the power flow analysis
+[result, data] = runpf(...) returns results of the power flow analysis and DATA input
 ```
 
 ###  Examples:
