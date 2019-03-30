@@ -49,7 +49,7 @@ DATA
 
   | Command | Description 
   | --- | --- |
-  |`'maxIter',value`| `value = x`, maximum number of the Newton-Raphson iterations (x)
+  |`'maxIter',value`| specifies the maximum number of iterations x for the Gauss-Newton algorithm <br> `value = x, default setting: 500`
 
 <br>
 </br>
