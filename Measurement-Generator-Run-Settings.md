@@ -57,11 +57,11 @@ SET
 
   | Command | Description 
   | --- | --- 
-  |`'pmuOptimal'`| optimal PMU location to make the entire system completely observable by phasor measurements only [1]   
-  |`'pmuRedundancy',value`| `value = x`, random selection of phasor measurements according to redundancy (x), default setting: `maximum value of legacy redundancy`
-  |`'pmuDevice',value`| `value = x`, enables phasor measurements according to number of measurement devices (x) placed on buses, default setting: `all PMUs are active`
-  |`'legRedundancy',value`| `value = x`, random selection of legacy measurements according to redundancy (x), default setting: `maximum value of phasor redundancy`
-  |`'legDevice',value`| `value = [x y z v]`, enables legacy measurements according to device subsets [power flow], [current magnitude], [power injection], [voltage magnitude], default setting: `all legacy devices are active`
+  |`'pmuOptimal'`| deploys phasor measurements according to the optimal PMU location, where the system is completely observable only by phasor measurements   
+  |`'pmuRedundancy',value`| deploys random angle and magnitude measurements measured by PMUs according to the corresponding redundancy x <br> `value = x, default setting: maximum redundancy`
+  |`'pmuDevice',value`| deploys phasor measurements according to the random selection of PMUs x placed on buses, where measurement set contains voltage and current phasor measurements associated with the corresponding PMU <br> `value = x, default setting: all PMUs are active`
+  |`'legRedundancy',value`| deploys random selection of legacy measurements according the corresponding redundancy x <br> `value = x, default setting: maximum redundancy`
+  |`'legDevice',value`| deploys legacy measurements according to the random selection of legacy devices placed on branches or buses, where measurement set contains power flow x, current magnitude y, power injection z and voltage magnitude v measurements  <br> `value = [x y z v], default setting: all devices are active`
 
 <br>
 </br>
@@ -69,18 +69,15 @@ VARIANCE
 
   | Command | Description 
   | --- | --- 
-  |`'pmuUnique',value`| `value = x`, applied unique variance (x) over all phasor measurements, default setting: `value = 1e-12`
-  |`'pmuRandom',value`| `value = [x y]`, randomized variances within limits (x) and (y) applied over all phasor measurements, default setting: `value = [1e-12 1e-10]`
-  |`'pmuType',value`| `value = [x y z v]`, defining variances over the subset of measurements from PMUs [current magnitude], [current angle], [voltage magnitude], [voltage angle], default setting: `value = [1e-10 1e-12 1e-10 1e-12]`  
-  |`'legUnique',value`| `value = x`, applied unique variance (x) over all legacy measurements, default setting: `value = 1e-8`
- |`'legRandom',value`| `value = [x y]`, randomized variances within limits (x) and (y) applied over all legacy measurements, default setting: `value = [1e-9 1e-8]`
-  |`'legType',value`| `value = [x y z v p q]`, defining variances over the subset of legacy measurements [active flow], [reactive flow], [current magnitude], [active injection], [reactive injection], [voltage magnitude], default setting `value = [1e-6 1e-8 1e-8 1e-6 1e-8 1e-8]`  
+  |`'pmuUnique',value`| applies fixed-value variance x over all phasor measurements <br> `value = x,  default setting: 1e-12`
+  |`'pmuRandom',value`| selects variances uniformly at random within limits x and y applied over all phasor measurements <br> `value = [x y],  default setting: [1e-12 1e-10]`
+  |`'pmuType',value`| predefines variances over a given subset of angles and magnitudes measured by PMUs: current magnitude x, current angle y, voltage magnitude z and voltage angle v <br> `value = [x y z v],  default setting: [1e-10 1e-12 1e-10 1e-12]`  
+  |`'legUnique',value`| applies fixed-value variance x over all legacy measurements <br> `value = x, default setting: value = 1e-8`
+ |`'legRandom',value`| selects variances uniformly at random within limits x and y applied over all legacy measurements <br> `value = [x y], default setting: [1e-9 1e-8]`
+  |`'legType',value`| predefines variances over a given subset of legacy measurements: active flow x, reactive flow y, current magnitude z, active injection v, reactive injection p and voltage magnitude q <br> `value = [x y z v p q], default setting: [1e-6 1e-8 1e-8 1e-6 1e-8 1e-8]` 
 
 ### Flowchart
 The measurement generator flowchart depicts the algorithm process according to user settings.
 <p align="center">
 <img src="https://github.com/mcosovic/PowerMarieEdu/blob/master/doc/figures/generator_chart.svg">
 </p>
-
-### References
-[1] B. Gou, “Optimal placement of PMUs by integer linear programming,” IEEE Trans. Power Syst., vol. 23, no. 3, pp. 1525–1526, Aug. 2008.
