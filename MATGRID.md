@@ -1,4 +1,4 @@
-<a href="#"><img align="right" width="150" src="https://github.com/mcosovic/MATGRID/blob/master/doc/figures/logo.png" /></a>
+<a href="#"><img align="right" width="125" src="https://github.com/mcosovic/MATGRID/blob/master/doc/figures/logo.png" /></a>
 MATGRID is an easy-to-use simulation tool for researchers and educators provided as a MATLAB package, with source code released under MIT License. MATGRID is inspired by Matpower and allows a variety of display and manipulation options.
 
 The software package, inter alia, includes:
