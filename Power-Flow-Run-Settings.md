@@ -36,7 +36,7 @@ DATA
 
   | Example| Description 
   | --- | --- |
-  |`'ieee30_41'`| loads the power system data (first input argument in the `runpf` function) 
+  |`'ieee30_41'`| loads the power system data <br> (first input argument in the `runpf` function) 
 
 <br>
 </br>
