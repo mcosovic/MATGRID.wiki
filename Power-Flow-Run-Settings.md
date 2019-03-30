@@ -19,9 +19,9 @@ runpf(DATA, METHOD, LIMIT, ATTACH, DISPLAY, EXPORT);
 ### Description:
 ```
 runpf(DATA, METHOD) computes power flow problem
-runpf(DATA, METHOD, LIMIT) considering reactive power and voltage magnitude limits
-runpf(DATA, METHOD, LIMIT, ATTACH) considering the maximum number of iterations
-runpf(DATA, METHOD, LIMIT, ATTACH, DISPLAY, EXPORT) showing results and export models
+runpf(DATA, METHOD, LIMIT) sets reactive power and voltage magnitude limits
+runpf(DATA, METHOD, LIMIT, ATTACH) sets the maximum number of iterations
+runpf(DATA, METHOD, LIMIT, ATTACH, DISPLAY, EXPORT) shows results and exports models
 ```
 
 ### Input Arguments:
