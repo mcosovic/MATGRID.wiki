@@ -55,8 +55,8 @@ START
   | --- | --- |
   |`'warm'`| the Gauss-Newton initial point defined as the one applied in AC power flow  
   |`'exact'`| the Gauss-Newton initial point defined from the exact values, if those exist
-  |`'flat',value`| the Gauss-Newton initial point defined according voltage angles in degrees `x` and magnitudes in per-units `y` <br> `value = [x y]`, default setting: `value = [0 1]` 
-  |`'random',value`|  the Gauss-Newton initial point defined using random perturbation between the minimum `x` and maximum `y` values of voltage angles in degrees, and minimum `z` and maximum `v` values of voltage magnitudes in per-units <br> `value = [x y z v]`, default setting: `value = [-0.5 0.5 0.95 1.05]`
+  |`'flat',value`| the Gauss-Newton initial point defined according voltage angles in degrees `x` and magnitudes in per-units `y` <br> `value = [x y]`, default setting: `[0 1]` 
+  |`'random',value`|  the Gauss-Newton initial point defined using random perturbation between the minimum `x` and maximum `y` values of voltage angles in degrees, and minimum `z` and maximum `v` values of voltage magnitudes in per-units <br> `value = [x y z v]`, default setting: `[-0.5 0.5 0.95 1.05]`
 
 <br>
 </br>
