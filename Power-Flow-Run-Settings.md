@@ -23,7 +23,7 @@ runpf(DATA, METHOD, LIMIT, ATTACH, DISPLAY, EXPORT) shows results and exports mo
 
 ###  Examples:
 ```
-runpf('ieee14_20', 'nr', 'main');
+[data, result] = runpf('ieee14_20', 'nr', 'main');
 [data, result] = runpf('ieee14_20', 'fdnr', 'main');
 [~, result] = runpf('ieee14_20', 'gs', 'reactive', 'main');
 runpf('ieee14_20', 'dc', 'main', 'branch' 'save'); 
