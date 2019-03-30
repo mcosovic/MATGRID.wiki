@@ -31,4 +31,4 @@ VARIANCE
   |`'pmuType',value`| predefines variances over a given subset of angles and magnitudes measured by PMUs: current magnitude x, current angle y, voltage magnitude z, voltage angle v <br> `value = [x y z v],  default setting: [1e-10 1e-12 1e-10 1e-12]`  
   |`'legUnique',value`| applies fixed-value variance x over all legacy measurements <br> `value = x, default setting: value = 1e-8`
  |`'legRandom',value`| selects variances uniformly at random within limits x and y applied over all legacy measurements <br> `value = [x y], default setting: [1e-9 1e-8]`
-  |`'legType',value`| predefines variances over a given subset of legacy measurements: active flow x, reactive flow y, current magnitude z, active injection v, reactive injection p, voltage magnitude q, `value = [x y z v p q], default setting: [1e-6 1e-8 1e-8 1e-6 1e-8 1e-8]`  
+  |`'legType',value`| predefines variances over a given subset of legacy measurements: active flow x, reactive flow y, current magnitude z, active injection v, reactive injection p, voltage magnitude q <br> `value = [x y z v p q], default setting: [1e-6 1e-8 1e-8 1e-6 1e-8 1e-8]`  
