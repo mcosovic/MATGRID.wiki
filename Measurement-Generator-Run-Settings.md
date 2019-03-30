@@ -10,13 +10,13 @@ rungen(DATA, LIMIT, ATTACH, SET, VARIANCE)
 
 ### Description:
 ```
-leeloo(DATA, LIMIT, ATTACH, SET) defines measurement set, active and inactive measurements
-leeloo(DATA, LIMIT, ATTACH, SET, VARIANCE) defines measurement values
+rungen(DATA, LIMIT, ATTACH, SET) defines measurement set, active and inactive measurements
+rungen(DATA, LIMIT, ATTACH, SET, VARIANCE) defines measurement values
 ```
 
 ### Output:
 ```
-[data] = runpf(...) returns the power system and measurement data
+[data] = rungen(...) returns the power system and measurement data
 ```
 
 ### Examples:
