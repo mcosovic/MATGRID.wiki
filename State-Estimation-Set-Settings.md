@@ -17,7 +17,7 @@ runse(..., SET) defines the measurement set (active and inactive measurements)
 runse('ieee14_20', 'nonlinear', 'warm', 'legRedundancy', 4, 'main');
 runse('ieee14_20', 'nonlinear', 'bad', 'pmuDevice', 4, 'legRedundancy', 4, 'main');
 runse('ieee14_20', 'pmu', 'bad', 'pmuOptimal', 'estimate');
-runse('ieee14_20', 'dc', 'legDevice', [10 0 4 0], 'estimate', 'save');
+runse('ieee14_20', 'dc', 'legDevice', [34 0 11 0], 'estimate', 'save');
 ```
 
 ### Input Arguments:
