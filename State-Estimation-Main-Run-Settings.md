@@ -73,7 +73,7 @@ START
   |`'maxIter',value`| specifies the maximum number of iterations x for the Gauss-Newton algorithm <br> `value = x, default setting: 500`
   |`'lav'`| runs the non-linear or linear state estimatiom based on the least absolute values 
   |`'bad',value`| runs the bad data processing using the identification threshold x <br> `value = x, default setting: 3` <br> <br> runs bad data processing using the identification threshold x, with the maximum number of passes y throughout the state estimation algorithm <br> `value = [x y]`
-  |`'observe'`| runs the observability analysis <br> the DC state estimation only , beta version, please treat the results with attention)
+  |`'observe'`| runs the observability analysis <br> the DC state estimation only , beta version, please treat the results with attention
 
 
 <br>
