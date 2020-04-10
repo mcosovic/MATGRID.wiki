@@ -13,7 +13,7 @@
   * [Run Settings][StateGeneratorOptions]
 
 
-[home]: https://github.com/mcosovic/MATGRID/wiki/MATGRID
+[home]: https://github.com/mcosovic/JuliaGrid/wiki/MATGRID
 [PowerFlow]: https://github.com/mcosovic/JuliaGrid/wiki/Power-Flow
 [PowerFlowInputs]: https://github.com/mcosovic/JuliaGrid/wiki/Power-Flow-Input-Data
 [PowerFlowOptions]: https://github.com/mcosovic/JuliaGrid/wiki/Power-Flow-Run-Settings
