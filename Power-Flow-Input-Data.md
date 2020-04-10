@@ -1,8 +1,8 @@
-The default input data is located in the **data** directory as the h5-file or xlsx-file, with variables bus, generator, branch, and basePower.  
+The input data is located in the data directory as the mat-file with the struct variable data. The power system data is provided as the variable data.system, with variables bus, generator, line, inTransformer, shiftTransformer, and baseMVA.
 
-The minimum amount of information within an instance of the data structure required to run the module requires a bus branch. 
+The minimum amount of information within an instance of the data structure required to run the module requires a bus, one of the variables line, inTransformer, and shiftTransformer.
 
-First, the system base power is defined in (MVA) using `basePower`, and in the following, we describe the structure of other variables involved in the input file. 
+First, the system base power is defined in (MVA) using data.system.baseMVA, and in the following, we describe the structure of other variables involved in data.system.
 
 <br>
 </br>
