@@ -29,7 +29,7 @@ runpf('ieee14_20', 'gs', 'reactive', 'main');
 runpf('ieee14_20', 'dc', 'main', 'branch' 'save'); 
 ```
 
-### Input Varargs:
+### Input Arguments:
 
 </br>
 DATA
@@ -50,7 +50,6 @@ METHOD
   |`'fdnr'`| runs the AC power flow analysis using fast decoupled Newton-Raphson algorithm 
   |`'dc'`| runs the DC power flow analysis
 
-### Input Keyword Arguments: 
 <br>
 </br>
  LIMITS
